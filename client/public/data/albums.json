@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T12:21:26.265Z",
+  "generatedAt": "2026-12-08T06:21:41.735Z",
   "source": {
     "rootFolderId": "1A50RPh0VKKkc2nmOrNzw5GwTawKNVyRn",
     "rootFolderName": "Website_LHN",
@@ -7644,7 +7644,7 @@
       "date": "12.2026",
       "location": "Thiết kế phụng vụ",
       "createdAt": "2026-12-01T11:49:51.650Z",
-      "count": 44,
+      "count": 56,
       "cover": "https://drive.google.com/thumbnail?id=1lelvfdAXk1tvVSON6ewOkJkU6ubS95aE&sz=w1600",
       "accent": "green",
       "description": "Album CN02 MuaVong B va Tuan02MV tu 06 12 den 12 12.",
@@ -7876,6 +7876,178 @@
         },
         {
           "id": "20.02",
+          "slug": "cn02-muavong-b-va-tuan02mv-tu-06-12-den-12-12--duc-me-vo-nhiem",
+          "parentSlug": "cn02-muavong-b-va-tuan02mv-tu-06-12-den-12-12",
+          "title": "Duc Me Vo Nhiem",
+          "subtitle": "Thiết kế phụng vụ",
+          "date": "12.2026",
+          "location": "Thiết kế phụng vụ",
+          "createdAt": "2026-12-02T07:21:49.476Z",
+          "count": 12,
+          "cover": "https://drive.google.com/thumbnail?id=1gi1IGNWUZkTjKUjBhsBmZEmZsTPMzRXV&sz=w1600",
+          "accent": "green",
+          "description": "Album Duc Me Vo Nhiem.",
+          "photos": [
+            {
+              "id": "1OWs5AydtaShqRJn2yH7k1omp31iZIBKZ",
+              "title": "12 08 DMVN BaiDoc 1 BG",
+              "location": "Duc Me Vo Nhiem",
+              "date": "12.2025",
+              "createdAt": "2026-12-02T07:22:20.366Z",
+              "modifiedAt": "2025-12-03T05:42:09.058Z",
+              "src": "https://drive.google.com/thumbnail?id=1OWs5AydtaShqRJn2yH7k1omp31iZIBKZ&sz=w1600",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1OWs5AydtaShqRJn2yH7k1omp31iZIBKZ",
+              "orientation": "landscape",
+              "mimeType": "image/jpeg",
+              "isBackground": true
+            },
+            {
+              "id": "1gi1IGNWUZkTjKUjBhsBmZEmZsTPMzRXV",
+              "title": "12 08 DMVN BaiDoc 1",
+              "location": "Duc Me Vo Nhiem",
+              "date": "12.2025",
+              "createdAt": "2026-12-02T07:22:27.834Z",
+              "modifiedAt": "2025-12-03T05:42:23.030Z",
+              "src": "https://drive.google.com/thumbnail?id=1gi1IGNWUZkTjKUjBhsBmZEmZsTPMzRXV&sz=w1600",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1gi1IGNWUZkTjKUjBhsBmZEmZsTPMzRXV",
+              "orientation": "landscape",
+              "mimeType": "image/jpeg",
+              "isBackground": false
+            },
+            {
+              "id": "1Y7q5R46_JbRuWIVeLG8HZzSTu8C1VUZ7",
+              "title": "12 08 DMVN BaiDoc 2 BG",
+              "location": "Duc Me Vo Nhiem",
+              "date": "12.2025",
+              "createdAt": "2026-12-02T07:22:17.294Z",
+              "modifiedAt": "2025-12-03T05:47:35.939Z",
+              "src": "https://drive.google.com/thumbnail?id=1Y7q5R46_JbRuWIVeLG8HZzSTu8C1VUZ7&sz=w1600",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1Y7q5R46_JbRuWIVeLG8HZzSTu8C1VUZ7",
+              "orientation": "landscape",
+              "mimeType": "image/jpeg",
+              "isBackground": true
+            },
+            {
+              "id": "11mXVtoFrd0fbjHUg3Nx5RL27cjUscG4e",
+              "title": "12 08 DMVN BaiDoc 2",
+              "location": "Duc Me Vo Nhiem",
+              "date": "12.2025",
+              "createdAt": "2026-12-02T07:22:23.513Z",
+              "modifiedAt": "2025-12-03T05:47:49.473Z",
+              "src": "https://drive.google.com/thumbnail?id=11mXVtoFrd0fbjHUg3Nx5RL27cjUscG4e&sz=w1600",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=11mXVtoFrd0fbjHUg3Nx5RL27cjUscG4e",
+              "orientation": "landscape",
+              "mimeType": "image/jpeg",
+              "isBackground": false
+            },
+            {
+              "id": "1gdd3oW96m7lOS3Z-PB4LtiN_NtoaF1N8",
+              "title": "12 08 DMVN Tin Mung BG",
+              "location": "Duc Me Vo Nhiem",
+              "date": "12.2025",
+              "createdAt": "2026-12-02T07:22:13.657Z",
+              "modifiedAt": "2025-12-03T05:20:47.611Z",
+              "src": "https://drive.google.com/thumbnail?id=1gdd3oW96m7lOS3Z-PB4LtiN_NtoaF1N8&sz=w1600",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1gdd3oW96m7lOS3Z-PB4LtiN_NtoaF1N8",
+              "orientation": "landscape",
+              "mimeType": "image/jpeg",
+              "isBackground": true
+            },
+            {
+              "id": "1cRkBmG-h10srcNaIAhjI9fniQvFONw3S",
+              "title": "12 08 DMVN Tin Mung",
+              "location": "Duc Me Vo Nhiem",
+              "date": "12.2025",
+              "createdAt": "2026-12-02T07:22:10.204Z",
+              "modifiedAt": "2025-12-03T05:20:58.667Z",
+              "src": "https://drive.google.com/thumbnail?id=1cRkBmG-h10srcNaIAhjI9fniQvFONw3S&sz=w1600",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1cRkBmG-h10srcNaIAhjI9fniQvFONw3S",
+              "orientation": "landscape",
+              "mimeType": "image/jpeg",
+              "isBackground": false
+            },
+            {
+              "id": "11UZx_oOQqEwH0HpSC3ySyKx4c4fdYBt2",
+              "title": "12 08 Duc Me Vo Nhiem LN1b BG",
+              "location": "Duc Me Vo Nhiem",
+              "date": "12.2025",
+              "createdAt": "2026-12-02T07:22:37.078Z",
+              "modifiedAt": "2025-12-03T06:48:11.866Z",
+              "src": "https://drive.google.com/thumbnail?id=11UZx_oOQqEwH0HpSC3ySyKx4c4fdYBt2&sz=w1600",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=11UZx_oOQqEwH0HpSC3ySyKx4c4fdYBt2",
+              "orientation": "landscape",
+              "mimeType": "image/jpeg",
+              "isBackground": true
+            },
+            {
+              "id": "1GPqmMftOLLPsIFUTjeM3FhA3U0IOCHPC",
+              "title": "12 08 Duc Me Vo Nhiem LN1b",
+              "location": "Duc Me Vo Nhiem",
+              "date": "12.2025",
+              "createdAt": "2026-12-02T07:22:54.800Z",
+              "modifiedAt": "2025-12-03T06:48:27.329Z",
+              "src": "https://drive.google.com/thumbnail?id=1GPqmMftOLLPsIFUTjeM3FhA3U0IOCHPC&sz=w1600",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1GPqmMftOLLPsIFUTjeM3FhA3U0IOCHPC",
+              "orientation": "landscape",
+              "mimeType": "image/jpeg",
+              "isBackground": false
+            },
+            {
+              "id": "1zv6axVPipsus3c0icc65gDCSRQVzcIfj",
+              "title": "12 08 Duc Me Vo Nhiem LN2 BG",
+              "location": "Duc Me Vo Nhiem",
+              "date": "12.2026",
+              "createdAt": "2026-12-02T07:22:43.929Z",
+              "modifiedAt": "2026-12-02T05:33:38.677Z",
+              "src": "https://drive.google.com/thumbnail?id=1zv6axVPipsus3c0icc65gDCSRQVzcIfj&sz=w1600",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1zv6axVPipsus3c0icc65gDCSRQVzcIfj",
+              "orientation": "landscape",
+              "mimeType": "image/jpeg",
+              "isBackground": true
+            },
+            {
+              "id": "1RW5j-ywaEs5HEkV0VvRHTRXAWN1T_zVs",
+              "title": "12 08 Duc Me Vo Nhiem LN2",
+              "location": "Duc Me Vo Nhiem",
+              "date": "12.2026",
+              "createdAt": "2026-12-02T07:22:51.043Z",
+              "modifiedAt": "2026-12-02T05:33:52.597Z",
+              "src": "https://drive.google.com/thumbnail?id=1RW5j-ywaEs5HEkV0VvRHTRXAWN1T_zVs&sz=w1600",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1RW5j-ywaEs5HEkV0VvRHTRXAWN1T_zVs",
+              "orientation": "landscape",
+              "mimeType": "image/jpeg",
+              "isBackground": false
+            },
+            {
+              "id": "1CTg1x3b9484u3m9JdfU-QNYbzQ-7JJ7J",
+              "title": "12 08 Duc Me Vo Nhiem LN3 BG",
+              "location": "Duc Me Vo Nhiem",
+              "date": "12.2026",
+              "createdAt": "2026-12-02T07:22:47.587Z",
+              "modifiedAt": "2026-12-02T07:20:00.022Z",
+              "src": "https://drive.google.com/thumbnail?id=1CTg1x3b9484u3m9JdfU-QNYbzQ-7JJ7J&sz=w1600",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1CTg1x3b9484u3m9JdfU-QNYbzQ-7JJ7J",
+              "orientation": "landscape",
+              "mimeType": "image/jpeg",
+              "isBackground": true
+            },
+            {
+              "id": "1B40AuY9Z21yQIwvdQh4LM7ahzXY46ZMH",
+              "title": "12 08 Duc Me Vo Nhiem LN3",
+              "location": "Duc Me Vo Nhiem",
+              "date": "12.2026",
+              "createdAt": "2026-12-02T07:22:40.469Z",
+              "modifiedAt": "2026-12-02T07:20:13.123Z",
+              "src": "https://drive.google.com/thumbnail?id=1B40AuY9Z21yQIwvdQh4LM7ahzXY46ZMH&sz=w1600",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1B40AuY9Z21yQIwvdQh4LM7ahzXY46ZMH",
+              "orientation": "landscape",
+              "mimeType": "image/jpeg",
+              "isBackground": false
+            }
+          ]
+        },
+        {
+          "id": "20.03",
           "slug": "cn02-muavong-b-va-tuan02mv-tu-06-12-den-12-12--tuan02mv-tu-06-12-den-12-12",
           "parentSlug": "cn02-muavong-b-va-tuan02mv-tu-06-12-den-12-12",
           "title": "Tuan02MV tu 06 12 den 12 12",
@@ -10482,6 +10654,444 @@
     },
     {
       "id": "29",
+      "slug": "cn03-muavong-b-va-tuan03mv-tu-13-12-den-19-12",
+      "title": "CN03 MuaVong B va Tuan03MV tu 13 12 den 19 12",
+      "subtitle": "Thiết kế phụng vụ",
+      "date": "12.2026",
+      "location": "Thiết kế phụng vụ",
+      "createdAt": "2026-12-08T05:23:28.427Z",
+      "count": 30,
+      "cover": "https://drive.google.com/thumbnail?id=1SlS4xpuTWaQvEWgEBPbDtM4Y5a4biRsc&sz=w1600",
+      "accent": "green",
+      "description": "Album CN03 MuaVong B va Tuan03MV tu 13 12 den 19 12.",
+      "photos": [],
+      "children": [
+        {
+          "id": "29.01",
+          "slug": "cn03-muavong-b-va-tuan03mv-tu-13-12-den-19-12--cn03-muavong-b",
+          "parentSlug": "cn03-muavong-b-va-tuan03mv-tu-13-12-den-19-12",
+          "title": "CN03 MuaVong B",
+          "subtitle": "Thiết kế phụng vụ",
+          "date": "12.2026",
+          "location": "Thiết kế phụng vụ",
+          "createdAt": "2026-12-08T05:23:48.148Z",
+          "count": 16,
+          "cover": "https://drive.google.com/thumbnail?id=1SlS4xpuTWaQvEWgEBPbDtM4Y5a4biRsc&sz=w1600",
+          "accent": "green",
+          "description": "Album CN03 MuaVong B.",
+          "photos": [
+            {
+              "id": "14DZ13JYnkWYQMMiIZ0oXmbjAB6w5-DEV",
+              "title": "CN03 MuaVong B LN1B BG",
+              "location": "CN03 MuaVong B",
+              "date": "12.2026",
+              "createdAt": "2026-12-08T05:55:43.527Z",
+              "modifiedAt": "2026-12-08T03:48:46.229Z",
+              "src": "https://drive.google.com/thumbnail?id=14DZ13JYnkWYQMMiIZ0oXmbjAB6w5-DEV&sz=w1600",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=14DZ13JYnkWYQMMiIZ0oXmbjAB6w5-DEV",
+              "orientation": "landscape",
+              "mimeType": "image/jpeg",
+              "isBackground": true
+            },
+            {
+              "id": "1SlS4xpuTWaQvEWgEBPbDtM4Y5a4biRsc",
+              "title": "CN03 MuaVong B LN1B Eng",
+              "location": "CN03 MuaVong B",
+              "date": "12.2026",
+              "createdAt": "2026-12-08T05:55:47.722Z",
+              "modifiedAt": "2026-12-08T03:49:02.454Z",
+              "src": "https://drive.google.com/thumbnail?id=1SlS4xpuTWaQvEWgEBPbDtM4Y5a4biRsc&sz=w1600",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1SlS4xpuTWaQvEWgEBPbDtM4Y5a4biRsc",
+              "orientation": "landscape",
+              "mimeType": "image/jpeg",
+              "isBackground": false
+            },
+            {
+              "id": "1SqZtL95mCs1yPQmt7anxbUBvJkoumB0D",
+              "title": "CN03 MuaVong B LN1B",
+              "location": "CN03 MuaVong B",
+              "date": "12.2026",
+              "createdAt": "2026-12-08T05:56:13.511Z",
+              "modifiedAt": "2026-12-08T03:49:15.968Z",
+              "src": "https://drive.google.com/thumbnail?id=1SqZtL95mCs1yPQmt7anxbUBvJkoumB0D&sz=w1600",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1SqZtL95mCs1yPQmt7anxbUBvJkoumB0D",
+              "orientation": "landscape",
+              "mimeType": "image/jpeg",
+              "isBackground": false
+            },
+            {
+              "id": "1NfGDR1XrrjohBUklIqASYLq7gT3IJhrU",
+              "title": "CN03 MuaVong B LN2 BG",
+              "location": "CN03 MuaVong B",
+              "date": "12.2026",
+              "createdAt": "2026-12-08T05:55:39.667Z",
+              "modifiedAt": "2026-12-08T05:12:28.529Z",
+              "src": "https://drive.google.com/thumbnail?id=1NfGDR1XrrjohBUklIqASYLq7gT3IJhrU&sz=w1600",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1NfGDR1XrrjohBUklIqASYLq7gT3IJhrU",
+              "orientation": "landscape",
+              "mimeType": "image/jpeg",
+              "isBackground": true
+            },
+            {
+              "id": "1LXHOgZzkldqcEsX_ynNnmLTCphOr10A6",
+              "title": "CN03 MuaVong B LN2 Eng",
+              "location": "CN03 MuaVong B",
+              "date": "12.2026",
+              "createdAt": "2026-12-08T05:55:35.288Z",
+              "modifiedAt": "2026-12-08T05:12:43.766Z",
+              "src": "https://drive.google.com/thumbnail?id=1LXHOgZzkldqcEsX_ynNnmLTCphOr10A6&sz=w1600",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1LXHOgZzkldqcEsX_ynNnmLTCphOr10A6",
+              "orientation": "landscape",
+              "mimeType": "image/jpeg",
+              "isBackground": false
+            },
+            {
+              "id": "14jjMy4pqZVAP5_r4n-pGj38rmxbDc1QW",
+              "title": "CN03 MuaVong B LN2 TN BG",
+              "location": "CN03 MuaVong B",
+              "date": "12.2026",
+              "createdAt": "2026-12-08T05:56:04.707Z",
+              "modifiedAt": "2026-12-08T05:17:51.202Z",
+              "src": "https://drive.google.com/thumbnail?id=14jjMy4pqZVAP5_r4n-pGj38rmxbDc1QW&sz=w1600",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=14jjMy4pqZVAP5_r4n-pGj38rmxbDc1QW",
+              "orientation": "landscape",
+              "mimeType": "image/jpeg",
+              "isBackground": true
+            },
+            {
+              "id": "1WUGD-UrjmS37zr16eDT4VdjzRwFwQs9z",
+              "title": "CN03 MuaVong B LN2 TN Eng",
+              "location": "CN03 MuaVong B",
+              "date": "12.2026",
+              "createdAt": "2026-12-08T05:56:09.058Z",
+              "modifiedAt": "2026-12-08T05:18:06.759Z",
+              "src": "https://drive.google.com/thumbnail?id=1WUGD-UrjmS37zr16eDT4VdjzRwFwQs9z&sz=w1600",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1WUGD-UrjmS37zr16eDT4VdjzRwFwQs9z",
+              "orientation": "landscape",
+              "mimeType": "image/jpeg",
+              "isBackground": false
+            },
+            {
+              "id": "1p6EhOmhr6070IkK9b07yc4elKq2TZJED",
+              "title": "CN03 MuaVong B LN2 TN",
+              "location": "CN03 MuaVong B",
+              "date": "12.2026",
+              "createdAt": "2026-12-08T05:55:56.041Z",
+              "modifiedAt": "2026-12-08T05:18:24.220Z",
+              "src": "https://drive.google.com/thumbnail?id=1p6EhOmhr6070IkK9b07yc4elKq2TZJED&sz=w1600",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1p6EhOmhr6070IkK9b07yc4elKq2TZJED",
+              "orientation": "landscape",
+              "mimeType": "image/jpeg",
+              "isBackground": false
+            },
+            {
+              "id": "1wnh-l9bVlNIOSf5-UozibHRDTAMZEZOx",
+              "title": "CN03 MuaVong B LN2",
+              "location": "CN03 MuaVong B",
+              "date": "12.2026",
+              "createdAt": "2026-12-08T05:55:51.604Z",
+              "modifiedAt": "2026-12-08T05:13:06.830Z",
+              "src": "https://drive.google.com/thumbnail?id=1wnh-l9bVlNIOSf5-UozibHRDTAMZEZOx&sz=w1600",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1wnh-l9bVlNIOSf5-UozibHRDTAMZEZOx",
+              "orientation": "landscape",
+              "mimeType": "image/jpeg",
+              "isBackground": false
+            },
+            {
+              "id": "1NS_lrzGl_q8mgBRr7azpbzirwQG30im6",
+              "title": "CN03 MuaVong B LN3 BG",
+              "location": "CN03 MuaVong B",
+              "date": "12.2026",
+              "createdAt": "2026-12-08T05:56:26.861Z",
+              "modifiedAt": "2026-12-08T05:54:17.126Z",
+              "src": "https://drive.google.com/thumbnail?id=1NS_lrzGl_q8mgBRr7azpbzirwQG30im6&sz=w1600",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1NS_lrzGl_q8mgBRr7azpbzirwQG30im6",
+              "orientation": "landscape",
+              "mimeType": "image/jpeg",
+              "isBackground": true
+            },
+            {
+              "id": "1A3hQphMlPY3KrTqjrP0Czb10eYr2RKsO",
+              "title": "CN03 MuaVong B LN3 Eng",
+              "location": "CN03 MuaVong B",
+              "date": "12.2026",
+              "createdAt": "2026-12-08T05:56:18.452Z",
+              "modifiedAt": "2026-12-08T05:54:33.395Z",
+              "src": "https://drive.google.com/thumbnail?id=1A3hQphMlPY3KrTqjrP0Czb10eYr2RKsO&sz=w1600",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1A3hQphMlPY3KrTqjrP0Czb10eYr2RKsO",
+              "orientation": "landscape",
+              "mimeType": "image/jpeg",
+              "isBackground": false
+            },
+            {
+              "id": "1DidT7Rs2IB79Vhx5yGVZkspfpzU6hKU2",
+              "title": "CN03 MuaVong B LN3",
+              "location": "CN03 MuaVong B",
+              "date": "12.2026",
+              "createdAt": "2026-12-08T05:56:00.764Z",
+              "modifiedAt": "2026-12-08T05:54:47.138Z",
+              "src": "https://drive.google.com/thumbnail?id=1DidT7Rs2IB79Vhx5yGVZkspfpzU6hKU2&sz=w1600",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1DidT7Rs2IB79Vhx5yGVZkspfpzU6hKU2",
+              "orientation": "landscape",
+              "mimeType": "image/jpeg",
+              "isBackground": false
+            },
+            {
+              "id": "1N8PRPkbKdZwW7wbsasC-Daa6MZAZFPZQ",
+              "title": "CN03 MVB BaiDoc1",
+              "location": "CN03 MuaVong B",
+              "date": "12.2026",
+              "createdAt": "2026-12-08T05:55:18.273Z",
+              "modifiedAt": "2026-12-08T03:00:38.953Z",
+              "src": "https://drive.google.com/thumbnail?id=1N8PRPkbKdZwW7wbsasC-Daa6MZAZFPZQ&sz=w1600",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1N8PRPkbKdZwW7wbsasC-Daa6MZAZFPZQ",
+              "orientation": "landscape",
+              "mimeType": "image/jpeg",
+              "isBackground": false
+            },
+            {
+              "id": "1FmvEQfcY1jrZJITCqoo9XhVgFaWaS78O",
+              "title": "CN03 MVB BaiDoc2",
+              "location": "CN03 MuaVong B",
+              "date": "12.2026",
+              "createdAt": "2026-12-08T05:55:18.286Z",
+              "modifiedAt": "2026-12-08T03:04:36.838Z",
+              "src": "https://drive.google.com/thumbnail?id=1FmvEQfcY1jrZJITCqoo9XhVgFaWaS78O&sz=w1600",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1FmvEQfcY1jrZJITCqoo9XhVgFaWaS78O",
+              "orientation": "landscape",
+              "mimeType": "image/jpeg",
+              "isBackground": false
+            },
+            {
+              "id": "1nCRKvT6rLK7JXihzjrbgj5WjY4kcwHFr",
+              "title": "CN03 MVB Tin Mung BG",
+              "location": "CN03 MuaVong B",
+              "date": "12.2026",
+              "createdAt": "2026-12-08T05:55:22.644Z",
+              "modifiedAt": "2026-12-08T03:14:51.062Z",
+              "src": "https://drive.google.com/thumbnail?id=1nCRKvT6rLK7JXihzjrbgj5WjY4kcwHFr&sz=w1600",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1nCRKvT6rLK7JXihzjrbgj5WjY4kcwHFr",
+              "orientation": "landscape",
+              "mimeType": "image/jpeg",
+              "isBackground": true
+            },
+            {
+              "id": "1x_MygcBoW4csg3aP8VST0umpsJV6-dZd",
+              "title": "CN03 MVB Tin Mung",
+              "location": "CN03 MuaVong B",
+              "date": "12.2026",
+              "createdAt": "2026-12-08T05:55:18.971Z",
+              "modifiedAt": "2026-12-08T03:15:03.032Z",
+              "src": "https://drive.google.com/thumbnail?id=1x_MygcBoW4csg3aP8VST0umpsJV6-dZd&sz=w1600",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1x_MygcBoW4csg3aP8VST0umpsJV6-dZd",
+              "orientation": "landscape",
+              "mimeType": "image/jpeg",
+              "isBackground": false
+            }
+          ]
+        },
+        {
+          "id": "29.02",
+          "slug": "cn03-muavong-b-va-tuan03mv-tu-13-12-den-19-12--tuan03mv-tu-13-12-den-19-12",
+          "parentSlug": "cn03-muavong-b-va-tuan03mv-tu-13-12-den-19-12",
+          "title": "Tuan03MV tu 13 12 den 19 12",
+          "subtitle": "Thiết kế phụng vụ",
+          "date": "12.2026",
+          "location": "Thiết kế phụng vụ",
+          "createdAt": "2026-12-08T05:23:43.274Z",
+          "count": 14,
+          "cover": "https://drive.google.com/thumbnail?id=1VIJJTNUjq0l5LZg8JnQd5pdjxij4iQtR&sz=w1600",
+          "accent": "green",
+          "description": "Album Tuan03MV tu 13 12 den 19 12.",
+          "photos": [
+            {
+              "id": "1tl7FYT1jQQd9hb_icaLGtZrqb7iGRyVR",
+              "title": "12 14 Thanh Gioan Thánh Giá LN1 BG",
+              "location": "Tuan03MV tu 13 12 den 19 12",
+              "date": "12.2026",
+              "createdAt": "2026-12-08T05:25:13.902Z",
+              "modifiedAt": "2026-12-07T08:39:12.731Z",
+              "src": "https://drive.google.com/thumbnail?id=1tl7FYT1jQQd9hb_icaLGtZrqb7iGRyVR&sz=w1600",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1tl7FYT1jQQd9hb_icaLGtZrqb7iGRyVR",
+              "orientation": "landscape",
+              "mimeType": "image/jpeg",
+              "isBackground": true
+            },
+            {
+              "id": "1VIJJTNUjq0l5LZg8JnQd5pdjxij4iQtR",
+              "title": "12 14 Thanh Gioan Thánh Giá LN1",
+              "location": "Tuan03MV tu 13 12 den 19 12",
+              "date": "12.2026",
+              "createdAt": "2026-12-08T05:25:13.868Z",
+              "modifiedAt": "2026-12-07T08:39:26.946Z",
+              "src": "https://drive.google.com/thumbnail?id=1VIJJTNUjq0l5LZg8JnQd5pdjxij4iQtR&sz=w1600",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1VIJJTNUjq0l5LZg8JnQd5pdjxij4iQtR",
+              "orientation": "landscape",
+              "mimeType": "image/jpeg",
+              "isBackground": false
+            },
+            {
+              "id": "19MN44JlntuCh4kv1QARDGpVZU-pNmfYG",
+              "title": "MV 17 12 LN BG",
+              "location": "Tuan03MV tu 13 12 den 19 12",
+              "date": "12.2025",
+              "createdAt": "2026-12-08T05:25:13.961Z",
+              "modifiedAt": "2025-12-09T02:41:19.560Z",
+              "src": "https://drive.google.com/thumbnail?id=19MN44JlntuCh4kv1QARDGpVZU-pNmfYG&sz=w1600",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=19MN44JlntuCh4kv1QARDGpVZU-pNmfYG",
+              "orientation": "landscape",
+              "mimeType": "image/jpeg",
+              "isBackground": true
+            },
+            {
+              "id": "15hVNASwhdwiN4VJHNrW_HFQ2XdM4r8QG",
+              "title": "MV 17 12 LN",
+              "location": "Tuan03MV tu 13 12 den 19 12",
+              "date": "12.2025",
+              "createdAt": "2026-12-08T05:25:17.415Z",
+              "modifiedAt": "2025-12-09T02:41:28.600Z",
+              "src": "https://drive.google.com/thumbnail?id=15hVNASwhdwiN4VJHNrW_HFQ2XdM4r8QG&sz=w1600",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=15hVNASwhdwiN4VJHNrW_HFQ2XdM4r8QG",
+              "orientation": "landscape",
+              "mimeType": "image/jpeg",
+              "isBackground": false
+            },
+            {
+              "id": "1J5wLDxYnRC-GxRTy9mInHN5jhx81Vp0i",
+              "title": "MV 18 12 LN BG",
+              "location": "Tuan03MV tu 13 12 den 19 12",
+              "date": "12.2025",
+              "createdAt": "2026-12-08T05:25:13.448Z",
+              "modifiedAt": "2025-12-09T03:01:07.107Z",
+              "src": "https://drive.google.com/thumbnail?id=1J5wLDxYnRC-GxRTy9mInHN5jhx81Vp0i&sz=w1600",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1J5wLDxYnRC-GxRTy9mInHN5jhx81Vp0i",
+              "orientation": "landscape",
+              "mimeType": "image/jpeg",
+              "isBackground": true
+            },
+            {
+              "id": "1FCsKGAQ0cbIGiLTZILR72LDD6eUNxPcz",
+              "title": "MV 18 12 LN",
+              "location": "Tuan03MV tu 13 12 den 19 12",
+              "date": "12.2025",
+              "createdAt": "2026-12-08T05:25:20.472Z",
+              "modifiedAt": "2025-12-09T03:01:20.112Z",
+              "src": "https://drive.google.com/thumbnail?id=1FCsKGAQ0cbIGiLTZILR72LDD6eUNxPcz&sz=w1600",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1FCsKGAQ0cbIGiLTZILR72LDD6eUNxPcz",
+              "orientation": "landscape",
+              "mimeType": "image/jpeg",
+              "isBackground": false
+            },
+            {
+              "id": "1byU-YAo-oipczwvFvWh1Vy8-n9H-SWxQ",
+              "title": "MV 19 12 LN BG",
+              "location": "Tuan03MV tu 13 12 den 19 12",
+              "date": "12.2025",
+              "createdAt": "2026-12-08T05:25:13.280Z",
+              "modifiedAt": "2025-12-09T03:39:38.911Z",
+              "src": "https://drive.google.com/thumbnail?id=1byU-YAo-oipczwvFvWh1Vy8-n9H-SWxQ&sz=w1600",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1byU-YAo-oipczwvFvWh1Vy8-n9H-SWxQ",
+              "orientation": "landscape",
+              "mimeType": "image/jpeg",
+              "isBackground": true
+            },
+            {
+              "id": "1MJNfW-pyvu0noG2Gj6nSSnAdtbqjERbD",
+              "title": "MV 19 12 LN",
+              "location": "Tuan03MV tu 13 12 den 19 12",
+              "date": "12.2025",
+              "createdAt": "2026-12-08T05:25:13.723Z",
+              "modifiedAt": "2025-12-09T03:39:56.809Z",
+              "src": "https://drive.google.com/thumbnail?id=1MJNfW-pyvu0noG2Gj6nSSnAdtbqjERbD&sz=w1600",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1MJNfW-pyvu0noG2Gj6nSSnAdtbqjERbD",
+              "orientation": "landscape",
+              "mimeType": "image/jpeg",
+              "isBackground": false
+            },
+            {
+              "id": "1Jf6VTPwGUBvhg8YHdvBXlcLqciaoPxVl",
+              "title": "T2 Tuan 03 MV LN BG",
+              "location": "Tuan03MV tu 13 12 den 19 12",
+              "date": "12.2025",
+              "createdAt": "2026-12-08T05:25:13.708Z",
+              "modifiedAt": "2025-12-08T06:56:05.850Z",
+              "src": "https://drive.google.com/thumbnail?id=1Jf6VTPwGUBvhg8YHdvBXlcLqciaoPxVl&sz=w1600",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1Jf6VTPwGUBvhg8YHdvBXlcLqciaoPxVl",
+              "orientation": "landscape",
+              "mimeType": "image/jpeg",
+              "isBackground": true
+            },
+            {
+              "id": "1oE9R05xol4unF4UklbSrBtyh7wAEHicf",
+              "title": "T2 Tuan 03 MV LN",
+              "location": "Tuan03MV tu 13 12 den 19 12",
+              "date": "12.2025",
+              "createdAt": "2026-12-08T05:25:23.369Z",
+              "modifiedAt": "2025-12-08T06:56:17.288Z",
+              "src": "https://drive.google.com/thumbnail?id=1oE9R05xol4unF4UklbSrBtyh7wAEHicf&sz=w1600",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1oE9R05xol4unF4UklbSrBtyh7wAEHicf",
+              "orientation": "landscape",
+              "mimeType": "image/jpeg",
+              "isBackground": false
+            },
+            {
+              "id": "1ZzJnpyM9ZwKlwGUa-eKr0WeR8O5dSKXe",
+              "title": "T3 Tuan 03 MV LN BG",
+              "location": "Tuan03MV tu 13 12 den 19 12",
+              "date": "12.2025",
+              "createdAt": "2026-12-08T05:25:13.845Z",
+              "modifiedAt": "2025-12-08T07:36:30.670Z",
+              "src": "https://drive.google.com/thumbnail?id=1ZzJnpyM9ZwKlwGUa-eKr0WeR8O5dSKXe&sz=w1600",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1ZzJnpyM9ZwKlwGUa-eKr0WeR8O5dSKXe",
+              "orientation": "landscape",
+              "mimeType": "image/jpeg",
+              "isBackground": true
+            },
+            {
+              "id": "1RRxajZN7KnDY-o8AxeQU5fFkpUZBKtvC",
+              "title": "T3 Tuan 03 MV LN",
+              "location": "Tuan03MV tu 13 12 den 19 12",
+              "date": "12.2025",
+              "createdAt": "2026-12-08T05:25:26.867Z",
+              "modifiedAt": "2025-12-08T07:36:42.279Z",
+              "src": "https://drive.google.com/thumbnail?id=1RRxajZN7KnDY-o8AxeQU5fFkpUZBKtvC&sz=w1600",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1RRxajZN7KnDY-o8AxeQU5fFkpUZBKtvC",
+              "orientation": "landscape",
+              "mimeType": "image/jpeg",
+              "isBackground": false
+            },
+            {
+              "id": "1Wl06EosxzKGIBiAWhSnivP-LrBVOobvO",
+              "title": "T4 Tuan 03 MV LN BG",
+              "location": "Tuan03MV tu 13 12 den 19 12",
+              "date": "12.2026",
+              "createdAt": "2026-12-08T05:25:13.396Z",
+              "modifiedAt": "2026-12-07T08:26:20.778Z",
+              "src": "https://drive.google.com/thumbnail?id=1Wl06EosxzKGIBiAWhSnivP-LrBVOobvO&sz=w1600",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1Wl06EosxzKGIBiAWhSnivP-LrBVOobvO",
+              "orientation": "landscape",
+              "mimeType": "image/jpeg",
+              "isBackground": true
+            },
+            {
+              "id": "1yJuonbNcDaxo8Bo--IQAGrTeGN2zOpEU",
+              "title": "T4 Tuan 03 MV LN",
+              "location": "Tuan03MV tu 13 12 den 19 12",
+              "date": "12.2026",
+              "createdAt": "2026-12-08T05:25:13.855Z",
+              "modifiedAt": "2026-12-07T08:26:31.558Z",
+              "src": "https://drive.google.com/thumbnail?id=1yJuonbNcDaxo8Bo--IQAGrTeGN2zOpEU&sz=w1600",
+              "downloadUrl": "https://drive.google.com/uc?export=download&id=1yJuonbNcDaxo8Bo--IQAGrTeGN2zOpEU",
+              "orientation": "landscape",
+              "mimeType": "image/jpeg",
+              "isBackground": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "30",
       "slug": "cn03-muavong-c",
       "title": "CN03 MuaVong C",
       "subtitle": "Thiết kế phụng vụ",
@@ -10535,7 +11145,7 @@
       ]
     },
     {
-      "id": "30",
+      "id": "31",
       "slug": "cn03-ps-a-tu-19-04-den-25-04",
       "title": "CN03 PS A tu 19 04 den 25 04",
       "subtitle": "Thiết kế phụng vụ",
@@ -10549,7 +11159,7 @@
       "photos": [],
       "children": [
         {
-          "id": "30.01",
+          "id": "31.01",
           "slug": "cn03-ps-a-tu-19-04-den-25-04--cn03-ps-a",
           "parentSlug": "cn03-ps-a-tu-19-04-den-25-04",
           "title": "CN03 PS A",
@@ -10890,7 +11500,7 @@
           ]
         },
         {
-          "id": "30.02",
+          "id": "31.02",
           "slug": "cn03-ps-a-tu-19-04-den-25-04--tuan-03-ps-tu-19-04-den-25-04",
           "parentSlug": "cn03-ps-a-tu-19-04-den-25-04",
           "title": "Tuan 03 PS tu 19 04 den 25 04",
@@ -11142,7 +11752,7 @@
       ]
     },
     {
-      "id": "31",
+      "id": "32",
       "slug": "cn03-ps-c-tu-04-05-den-10-05",
       "title": "CN03 PS C tu 04 05 den 10 05",
       "subtitle": "Thiết kế phụng vụ",
@@ -11156,7 +11766,7 @@
       "photos": [],
       "children": [
         {
-          "id": "31.01",
+          "id": "32.01",
           "slug": "cn03-ps-c-tu-04-05-den-10-05--cn03-ps-c",
           "parentSlug": "cn03-ps-c-tu-04-05-den-10-05",
           "title": "CN03 PS C",
@@ -11263,7 +11873,7 @@
           ]
         },
         {
-          "id": "31.02",
+          "id": "32.02",
           "slug": "cn03-ps-c-tu-04-05-den-10-05--ngay-trong-tuan",
           "parentSlug": "cn03-ps-c-tu-04-05-den-10-05",
           "title": "Ngay trong tuan",
@@ -11489,7 +12099,7 @@
       ]
     },
     {
-      "id": "32",
+      "id": "33",
       "slug": "cn03-tn-a-va-tuan03tn-tu-26-01-den-31-01",
       "title": "CN03 TN A va Tuan03TN tu 26 01 den 31 01",
       "subtitle": "Thiết kế phụng vụ",
@@ -11503,7 +12113,7 @@
       "photos": [],
       "children": [
         {
-          "id": "32.01",
+          "id": "33.01",
           "slug": "cn03-tn-a-va-tuan03tn-tu-26-01-den-31-01--cn03-tn-a",
           "parentSlug": "cn03-tn-a-va-tuan03tn-tu-26-01-den-31-01",
           "title": "Chúa Nhật Thứ 03 Thường Niên - Năm A",
@@ -11610,7 +12220,7 @@
           ]
         },
         {
-          "id": "32.02",
+          "id": "33.02",
           "slug": "cn03-tn-a-va-tuan03tn-tu-26-01-den-31-01--cn03-tn-a-thieunhi",
           "parentSlug": "cn03-tn-a-va-tuan03tn-tu-26-01-den-31-01",
           "title": "CN03 TN A ThieuNhi",
@@ -11665,7 +12275,7 @@
           ]
         },
         {
-          "id": "32.03",
+          "id": "33.03",
           "slug": "cn03-tn-a-va-tuan03tn-tu-26-01-den-31-01--tuan03tn-tu-26-01-den-31-01",
           "parentSlug": "cn03-tn-a-va-tuan03tn-tu-26-01-den-31-01",
           "title": "Tuan03TN tu 26 01 den 31 01",
@@ -11943,7 +12553,7 @@
       ]
     },
     {
-      "id": "33",
+      "id": "34",
       "slug": "cn03-tn-c",
       "title": "Chúa Nhật Thứ 03 Thường Niên - Năm C",
       "subtitle": "Mùa Thường Niên / Năm C",
@@ -11997,7 +12607,7 @@
       ]
     },
     {
-      "id": "34",
+      "id": "35",
       "slug": "cn04-muachay-a-va-tuan04mc-tu-16-03-den-21-03",
       "title": "CN04 MuaChay A va Tuan04MC tu 16 03 den 21 03",
       "subtitle": "Thiết kế phụng vụ",
@@ -12011,7 +12621,7 @@
       "photos": [],
       "children": [
         {
-          "id": "34.01",
+          "id": "35.01",
           "slug": "cn04-muachay-a-va-tuan04mc-tu-16-03-den-21-03--cn04-muachay-a",
           "parentSlug": "cn04-muachay-a-va-tuan04mc-tu-16-03-den-21-03",
           "title": "CN04 MuaChay A",
@@ -12235,7 +12845,7 @@
           ]
         },
         {
-          "id": "34.02",
+          "id": "35.02",
           "slug": "cn04-muachay-a-va-tuan04mc-tu-16-03-den-21-03--cn04-muachay-a-thieunhi",
           "parentSlug": "cn04-muachay-a-va-tuan04mc-tu-16-03-den-21-03",
           "title": "CN04 MuaChay A ThieuNhi",
@@ -12290,7 +12900,7 @@
           ]
         },
         {
-          "id": "34.03",
+          "id": "35.03",
           "slug": "cn04-muachay-a-va-tuan04mc-tu-16-03-den-21-03--thanh-giuse",
           "parentSlug": "cn04-muachay-a-va-tuan04mc-tu-16-03-den-21-03",
           "title": "Thanh Giuse",
@@ -12462,7 +13072,7 @@
           ]
         },
         {
-          "id": "34.04",
+          "id": "35.04",
           "slug": "cn04-muachay-a-va-tuan04mc-tu-16-03-den-21-03--tuan04mc-tu-16-03-den-21-03",
           "parentSlug": "cn04-muachay-a-va-tuan04mc-tu-16-03-den-21-03",
           "title": "Tuan04MC tu 16 03 den 21 03",
@@ -12688,7 +13298,7 @@
       ]
     },
     {
-      "id": "35",
+      "id": "36",
       "slug": "cn04-muachay-c",
       "title": "CN04 MuaChay C",
       "subtitle": "Thiết kế phụng vụ",
@@ -12742,7 +13352,7 @@
       ]
     },
     {
-      "id": "36",
+      "id": "37",
       "slug": "cn04-muavong-a-va-le-tu-22-12-den-sang-24-12",
       "title": "CN04 MuaVong A va Le tu 22 12 den sang 24 12",
       "subtitle": "Thiết kế phụng vụ",
@@ -12756,7 +13366,7 @@
       "photos": [],
       "children": [
         {
-          "id": "36.01",
+          "id": "37.01",
           "slug": "cn04-muavong-a-va-le-tu-22-12-den-sang-24-12--cn04-muavong-a",
           "parentSlug": "cn04-muavong-a-va-le-tu-22-12-den-sang-24-12",
           "title": "CN04 MuaVong A",
@@ -12915,7 +13525,7 @@
           ]
         },
         {
-          "id": "36.02",
+          "id": "37.02",
           "slug": "cn04-muavong-a-va-le-tu-22-12-den-sang-24-12--cn04-muavong-a-thieunhi",
           "parentSlug": "cn04-muavong-a-va-le-tu-22-12-den-sang-24-12",
           "title": "CN04 MuaVong A ThieuNhi",
@@ -12996,7 +13606,7 @@
           ]
         },
         {
-          "id": "36.03",
+          "id": "37.03",
           "slug": "cn04-muavong-a-va-le-tu-22-12-den-sang-24-12--le-tu-22-12-den-sang-24-12",
           "parentSlug": "cn04-muavong-a-va-le-tu-22-12-den-sang-24-12",
           "title": "Le tu 22 12 den sang 24 12",
@@ -13118,7 +13728,7 @@
       ]
     },
     {
-      "id": "37",
+      "id": "38",
       "slug": "cn04-muavong-c",
       "title": "CN04 MuaVong C",
       "subtitle": "Thiết kế phụng vụ",
@@ -13172,7 +13782,7 @@
       ]
     },
     {
-      "id": "38",
+      "id": "39",
       "slug": "cn04-ps-a-tu-26-04-den-02-05",
       "title": "CN04 PS A tu 26 04 den 02 05",
       "subtitle": "Thiết kế phụng vụ",
@@ -13186,7 +13796,7 @@
       "photos": [],
       "children": [
         {
-          "id": "38.01",
+          "id": "39.01",
           "slug": "cn04-ps-a-tu-26-04-den-02-05--cn04-ps-a",
           "parentSlug": "cn04-ps-a-tu-26-04-den-02-05",
           "title": "CN04 PS A",
@@ -13501,7 +14111,7 @@
           ]
         },
         {
-          "id": "38.02",
+          "id": "39.02",
           "slug": "cn04-ps-a-tu-26-04-den-02-05--tuan-04-ps-tu-26-04-den-02-05",
           "parentSlug": "cn04-ps-a-tu-26-04-den-02-05",
           "title": "Tuan 04 PS tu 26 04 den 02 05",
@@ -13896,7 +14506,7 @@
       ]
     },
     {
-      "id": "39",
+      "id": "40",
       "slug": "cn04-ps-c-tu-11-05-den-17-05",
       "title": "CN04 PS C tu 11 05 den 17 05",
       "subtitle": "Thiết kế phụng vụ",
@@ -13910,7 +14520,7 @@
       "photos": [],
       "children": [
         {
-          "id": "39.01",
+          "id": "40.01",
           "slug": "cn04-ps-c-tu-11-05-den-17-05--cn04-ps-c",
           "parentSlug": "cn04-ps-c-tu-11-05-den-17-05",
           "title": "CN04 PS C",
@@ -14030,7 +14640,7 @@
           ]
         },
         {
-          "id": "39.02",
+          "id": "40.02",
           "slug": "cn04-ps-c-tu-11-05-den-17-05--ngay-trong-tuan",
           "parentSlug": "cn04-ps-c-tu-11-05-den-17-05",
           "title": "Ngay trong tuan",
@@ -14256,7 +14866,7 @@
       ]
     },
     {
-      "id": "40",
+      "id": "41",
       "slug": "cn04-tn-a-va-tuan04tn-tu-02-02-den-07-02",
       "title": "CN04 TN A va Tuan04TN tu 02 02 den 07 02",
       "subtitle": "Thiết kế phụng vụ",
@@ -14270,7 +14880,7 @@
       "photos": [],
       "children": [
         {
-          "id": "40.01",
+          "id": "41.01",
           "slug": "cn04-tn-a-va-tuan04tn-tu-02-02-den-07-02--cn04-tn-a",
           "parentSlug": "cn04-tn-a-va-tuan04tn-tu-02-02-den-07-02",
           "title": "Chúa Nhật Thứ 04 Thường Niên - Năm A",
@@ -14377,7 +14987,7 @@
           ]
         },
         {
-          "id": "40.02",
+          "id": "41.02",
           "slug": "cn04-tn-a-va-tuan04tn-tu-02-02-den-07-02--cn04-tn-a-thieunhi",
           "parentSlug": "cn04-tn-a-va-tuan04tn-tu-02-02-den-07-02",
           "title": "CN04 TN A ThieuNhi",
@@ -14432,7 +15042,7 @@
           ]
         },
         {
-          "id": "40.03",
+          "id": "41.03",
           "slug": "cn04-tn-a-va-tuan04tn-tu-02-02-den-07-02--tuan04tn-tu-02-02-den-07-02",
           "parentSlug": "cn04-tn-a-va-tuan04tn-tu-02-02-den-07-02",
           "title": "Tuan04TN tu 02 02 den 07 02",
@@ -14749,7 +15359,7 @@
       ]
     },
     {
-      "id": "41",
+      "id": "42",
       "slug": "cn05-muachay-a-va-tuan05mc-tu-23-03-den-28-03",
       "title": "CN05 MuaChay A va Tuan05MC tu 23 03 den 28 03",
       "subtitle": "Thiết kế phụng vụ",
@@ -14763,7 +15373,7 @@
       "photos": [],
       "children": [
         {
-          "id": "41.01",
+          "id": "42.01",
           "slug": "cn05-muachay-a-va-tuan05mc-tu-23-03-den-28-03--cn05-muachay-a",
           "parentSlug": "cn05-muachay-a-va-tuan05mc-tu-23-03-den-28-03",
           "title": "CN05 MuaChay A",
@@ -14987,7 +15597,7 @@
           ]
         },
         {
-          "id": "41.02",
+          "id": "42.02",
           "slug": "cn05-muachay-a-va-tuan05mc-tu-23-03-den-28-03--cn05-muachay-a-thieunhi",
           "parentSlug": "cn05-muachay-a-va-tuan05mc-tu-23-03-den-28-03",
           "title": "CN05 MuaChay A ThieuNhi",
@@ -15120,7 +15730,7 @@
           ]
         },
         {
-          "id": "41.03",
+          "id": "42.03",
           "slug": "cn05-muachay-a-va-tuan05mc-tu-23-03-den-28-03--le-truyen-tin",
           "parentSlug": "cn05-muachay-a-va-tuan05mc-tu-23-03-den-28-03",
           "title": "Le Truyen Tin",
@@ -15253,7 +15863,7 @@
           ]
         },
         {
-          "id": "41.04",
+          "id": "42.04",
           "slug": "cn05-muachay-a-va-tuan05mc-tu-23-03-den-28-03--tuan05mc-tu-23-03-den-28-03",
           "parentSlug": "cn05-muachay-a-va-tuan05mc-tu-23-03-den-28-03",
           "title": "Tuan05MC tu 23 03 den 28 03",
@@ -15466,7 +16076,7 @@
       ]
     },
     {
-      "id": "42",
+      "id": "43",
       "slug": "cn05-muachay-c",
       "title": "CN05 MuaChay C",
       "subtitle": "Thiết kế phụng vụ",
@@ -15559,7 +16169,7 @@
       ]
     },
     {
-      "id": "43",
+      "id": "44",
       "slug": "cn05-ps-a-tu-03-05-den-09-05",
       "title": "CN05 PS A tu 03 05 den 09 05",
       "subtitle": "Thiết kế phụng vụ",
@@ -15573,7 +16183,7 @@
       "photos": [],
       "children": [
         {
-          "id": "43.01",
+          "id": "44.01",
           "slug": "cn05-ps-a-tu-03-05-den-09-05--cn05-ps-a",
           "parentSlug": "cn05-ps-a-tu-03-05-den-09-05",
           "title": "CN05 PS A",
@@ -15823,7 +16433,7 @@
           ]
         },
         {
-          "id": "43.02",
+          "id": "44.02",
           "slug": "cn05-ps-a-tu-03-05-den-09-05--tuan-05-ps-tu-03-05-den-09-05",
           "parentSlug": "cn05-ps-a-tu-03-05-den-09-05",
           "title": "Tuan 05 PS tu 03 05 den 09 05",
@@ -16023,7 +16633,7 @@
       ]
     },
     {
-      "id": "44",
+      "id": "45",
       "slug": "cn05-ps-c-tu-18-05-den-24-05",
       "title": "CN05 PS C tu 18 05 den 24 05",
       "subtitle": "Thiết kế phụng vụ",
@@ -16037,7 +16647,7 @@
       "photos": [],
       "children": [
         {
-          "id": "44.01",
+          "id": "45.01",
           "slug": "cn05-ps-c-tu-18-05-den-24-05--cn05-ps-c",
           "parentSlug": "cn05-ps-c-tu-18-05-den-24-05",
           "title": "CN05 PS C",
@@ -16144,7 +16754,7 @@
           ]
         },
         {
-          "id": "44.02",
+          "id": "45.02",
           "slug": "cn05-ps-c-tu-18-05-den-24-05--ngay-trong-tuan",
           "parentSlug": "cn05-ps-c-tu-18-05-den-24-05",
           "title": "Ngay trong tuan",
@@ -16396,7 +17006,7 @@
       ]
     },
     {
-      "id": "45",
+      "id": "46",
       "slug": "cn05-tn-a-va-tuan05tn-tu-09-02-den-14-02",
       "title": "CN05 TN A va Tuan05TN tu 09 02 den 14 02",
       "subtitle": "Thiết kế phụng vụ",
@@ -16410,7 +17020,7 @@
       "photos": [],
       "children": [
         {
-          "id": "45.01",
+          "id": "46.01",
           "slug": "cn05-tn-a-va-tuan05tn-tu-09-02-den-14-02--cn05-tn-a",
           "parentSlug": "cn05-tn-a-va-tuan05tn-tu-09-02-den-14-02",
           "title": "Chúa Nhật Thứ 05 Thường Niên - Năm A",
@@ -16556,7 +17166,7 @@
           ]
         },
         {
-          "id": "45.02",
+          "id": "46.02",
           "slug": "cn05-tn-a-va-tuan05tn-tu-09-02-den-14-02--cn05-tn-a-thieunhi",
           "parentSlug": "cn05-tn-a-va-tuan05tn-tu-09-02-den-14-02",
           "title": "CN05 TN A ThieuNhi",
@@ -16611,7 +17221,7 @@
           ]
         },
         {
-          "id": "45.03",
+          "id": "46.03",
           "slug": "cn05-tn-a-va-tuan05tn-tu-09-02-den-14-02--duc-me-lo-duc",
           "parentSlug": "cn05-tn-a-va-tuan05tn-tu-09-02-den-14-02",
           "title": "Duc Me Lo Duc",
@@ -16692,7 +17302,7 @@
           ]
         },
         {
-          "id": "45.04",
+          "id": "46.04",
           "slug": "cn05-tn-a-va-tuan05tn-tu-09-02-den-14-02--tuan05tn-tu-09-02-den-14-02",
           "parentSlug": "cn05-tn-a-va-tuan05tn-tu-09-02-den-14-02",
           "title": "Tuan05TN tu 09 02 den 14 02",
@@ -16918,7 +17528,7 @@
       ]
     },
     {
-      "id": "46",
+      "id": "47",
       "slug": "cn05-tn-c",
       "title": "Chúa Nhật Thứ 05 Thường Niên - Năm C",
       "subtitle": "Mùa Thường Niên / Năm C",
@@ -17011,7 +17621,7 @@
       ]
     },
     {
-      "id": "47",
+      "id": "48",
       "slug": "cn06-ps-a-tu-10-05-den-16-05",
       "title": "CN06 PS A tu 10 05 den 16 05",
       "subtitle": "Thiết kế phụng vụ",
@@ -17025,7 +17635,7 @@
       "photos": [],
       "children": [
         {
-          "id": "47.01",
+          "id": "48.01",
           "slug": "cn06-ps-a-tu-10-05-den-16-05--cn06-ps-a",
           "parentSlug": "cn06-ps-a-tu-10-05-den-16-05",
           "title": "CN06 PS A",
@@ -17210,7 +17820,7 @@
           ]
         },
         {
-          "id": "47.02",
+          "id": "48.02",
           "slug": "cn06-ps-a-tu-10-05-den-16-05--tuan-06-ps-tu-10-05-den-16-05",
           "parentSlug": "cn06-ps-a-tu-10-05-den-16-05",
           "title": "Tuan 06 PS tu 10 05 den 16 05",
@@ -17475,7 +18085,7 @@
       ]
     },
     {
-      "id": "48",
+      "id": "49",
       "slug": "cn06-ps-c-tu-25-05-den-31-05",
       "title": "CN06 PS C tu 25 05 den 31 05",
       "subtitle": "Thiết kế phụng vụ",
@@ -17489,7 +18099,7 @@
       "photos": [],
       "children": [
         {
-          "id": "48.01",
+          "id": "49.01",
           "slug": "cn06-ps-c-tu-25-05-den-31-05--cn06-ps-c",
           "parentSlug": "cn06-ps-c-tu-25-05-den-31-05",
           "title": "CN06 PS C",
@@ -17596,7 +18206,7 @@
           ]
         },
         {
-          "id": "48.02",
+          "id": "49.02",
           "slug": "cn06-ps-c-tu-25-05-den-31-05--ngay-trong-tuan",
           "parentSlug": "cn06-ps-c-tu-25-05-den-31-05",
           "title": "Ngay trong tuan",
@@ -17926,7 +18536,7 @@
       ]
     },
     {
-      "id": "49",
+      "id": "50",
       "slug": "cn06-tn-a-tet-le-tro",
       "title": "CN06 TN A TET LE TRO",
       "subtitle": "Thiết kế phụng vụ",
@@ -17940,7 +18550,7 @@
       "photos": [],
       "children": [
         {
-          "id": "49.01",
+          "id": "50.01",
           "slug": "cn06-tn-a-tet-le-tro--cn06-tn-a",
           "parentSlug": "cn06-tn-a-tet-le-tro",
           "title": "Chúa Nhật Thứ 06 Thường Niên - Năm A",
@@ -18047,7 +18657,7 @@
           ]
         },
         {
-          "id": "49.02",
+          "id": "50.02",
           "slug": "cn06-tn-a-tet-le-tro--cn06-tn-a-thieunhi",
           "parentSlug": "cn06-tn-a-tet-le-tro",
           "title": "CN06 TN A ThieuNhi",
@@ -18102,7 +18712,7 @@
           ]
         },
         {
-          "id": "49.03",
+          "id": "50.03",
           "slug": "cn06-tn-a-tet-le-tro--le-tro-2026",
           "parentSlug": "cn06-tn-a-tet-le-tro",
           "title": "LE TRO 2026",
@@ -18222,7 +18832,7 @@
           ]
         },
         {
-          "id": "49.04",
+          "id": "50.04",
           "slug": "cn06-tn-a-tet-le-tro--ngay-trong-tuan",
           "parentSlug": "cn06-tn-a-tet-le-tro",
           "title": "Ngay trong tuan",
@@ -18342,7 +18952,7 @@
           ]
         },
         {
-          "id": "49.05",
+          "id": "50.05",
           "slug": "cn06-tn-a-tet-le-tro--tet-2026",
           "parentSlug": "cn06-tn-a-tet-le-tro",
           "title": "TET 2026",
@@ -18357,7 +18967,7 @@
           "photos": [],
           "children": [
             {
-              "id": "49.05.01",
+              "id": "50.05.01",
               "slug": "cn06-tn-a-tet-le-tro--tet-2026--bai-doc",
               "parentSlug": "cn06-tn-a-tet-le-tro--tet-2026",
               "title": "Bai Doc",
@@ -18750,7 +19360,7 @@
               ]
             },
             {
-              "id": "49.05.02",
+              "id": "50.05.02",
               "slug": "cn06-tn-a-tet-le-tro--tet-2026--tet-2026",
               "parentSlug": "cn06-tn-a-tet-le-tro--tet-2026",
               "title": "Tet 2026",
@@ -18926,7 +19536,7 @@
       ]
     },
     {
-      "id": "50",
+      "id": "51",
       "slug": "cn06-tn-c",
       "title": "Chúa Nhật Thứ 06 Thường Niên - Năm C",
       "subtitle": "Mùa Thường Niên / Năm C",
@@ -19019,7 +19629,7 @@
       ]
     },
     {
-      "id": "51",
+      "id": "52",
       "slug": "cn07-ps-a-chuathangthien-tu-17-05-den-23-05",
       "title": "CN07 PS A ChuaThangThien tu 17 05 den 23 05",
       "subtitle": "Thiết kế phụng vụ",
@@ -19033,7 +19643,7 @@
       "photos": [],
       "children": [
         {
-          "id": "51.01",
+          "id": "52.01",
           "slug": "cn07-ps-a-chuathangthien-tu-17-05-den-23-05--cn07-ps-a-chuathangthien",
           "parentSlug": "cn07-ps-a-chuathangthien-tu-17-05-den-23-05",
           "title": "CN07 PS A ChuaThangThien",
@@ -19478,7 +20088,7 @@
           ]
         },
         {
-          "id": "51.02",
+          "id": "52.02",
           "slug": "cn07-ps-a-chuathangthien-tu-17-05-den-23-05--tuan-07-ps-tu-17-05-den-23-05",
           "parentSlug": "cn07-ps-a-chuathangthien-tu-17-05-den-23-05",
           "title": "Tuan 07 PS tu 17 05 den 23 05",
@@ -19756,7 +20366,7 @@
       ]
     },
     {
-      "id": "52",
+      "id": "53",
       "slug": "cn07-tn-c",
       "title": "Chúa Nhật Thứ 07 Thường Niên - Năm C",
       "subtitle": "Mùa Thường Niên / Năm C",
@@ -19823,7 +20433,7 @@
       ]
     },
     {
-      "id": "53",
+      "id": "54",
       "slug": "cn08-tn-c",
       "title": "Chúa Nhật Thứ 08 Thường Niên - Năm C",
       "subtitle": "Mùa Thường Niên / Năm C",
@@ -19890,7 +20500,7 @@
       ]
     },
     {
-      "id": "54",
+      "id": "55",
       "slug": "cn10-tn-b",
       "title": "Chúa Nhật Thứ 10 Thường Niên - Năm B",
       "subtitle": "Mùa Thường Niên / Năm B",
@@ -19944,7 +20554,7 @@
       ]
     },
     {
-      "id": "55",
+      "id": "56",
       "slug": "cn11-tn-a-va-tuan11tn-tu-15-06-den-20-06",
       "title": "CN11 TN A va Tuan11TN tu 15 06 den 20 06",
       "subtitle": "Thiết kế phụng vụ",
@@ -19958,7 +20568,7 @@
       "photos": [],
       "children": [
         {
-          "id": "55.01",
+          "id": "56.01",
           "slug": "cn11-tn-a-va-tuan11tn-tu-15-06-den-20-06--cn11-tn-a",
           "parentSlug": "cn11-tn-a-va-tuan11tn-tu-15-06-den-20-06",
           "title": "Chúa Nhật Thứ 11 Thường Niên - Năm A",
@@ -20143,7 +20753,7 @@
           ]
         },
         {
-          "id": "55.02",
+          "id": "56.02",
           "slug": "cn11-tn-a-va-tuan11tn-tu-15-06-den-20-06--ruoclelandau",
           "parentSlug": "cn11-tn-a-va-tuan11tn-tu-15-06-den-20-06",
           "title": "RuocLeLanDau",
@@ -20198,7 +20808,7 @@
           ],
           "children": [
             {
-              "id": "55.02.01",
+              "id": "56.02.01",
               "slug": "cn11-tn-a-va-tuan11tn-tu-15-06-den-20-06--ruoclelandau--file-in-bat",
               "parentSlug": "cn11-tn-a-va-tuan11tn-tu-15-06-den-20-06--ruoclelandau",
               "title": "File In Bat",
@@ -20268,7 +20878,7 @@
           ]
         },
         {
-          "id": "55.03",
+          "id": "56.03",
           "slug": "cn11-tn-a-va-tuan11tn-tu-15-06-den-20-06--tuan11tn-tu-15-06-den-20-06",
           "parentSlug": "cn11-tn-a-va-tuan11tn-tu-15-06-den-20-06",
           "title": "Tuan11TN tu 15 06 den 20 06",
@@ -20494,7 +21104,7 @@
       ]
     },
     {
-      "id": "56",
+      "id": "57",
       "slug": "cn11-tn-b",
       "title": "Chúa Nhật Thứ 11 Thường Niên - Năm B",
       "subtitle": "Mùa Thường Niên / Năm B",
@@ -20548,7 +21158,7 @@
       ]
     },
     {
-      "id": "57",
+      "id": "58",
       "slug": "cn12-tn-a-va-tuan12tn-tu-22-06-den-29-06",
       "title": "CN12 TN A va Tuan12TN tu 22 06 den 29 06",
       "subtitle": "Thiết kế phụng vụ",
@@ -20562,7 +21172,7 @@
       "photos": [],
       "children": [
         {
-          "id": "57.01",
+          "id": "58.01",
           "slug": "cn12-tn-a-va-tuan12tn-tu-22-06-den-29-06--cn12-tn-a",
           "parentSlug": "cn12-tn-a-va-tuan12tn-tu-22-06-den-29-06",
           "title": "Chúa Nhật Thứ 12 Thường Niên - Năm A",
@@ -20708,7 +21318,7 @@
           ]
         },
         {
-          "id": "57.02",
+          "id": "58.02",
           "slug": "cn12-tn-a-va-tuan12tn-tu-22-06-den-29-06--tuan12tn-tu-22-06-den-29-06",
           "parentSlug": "cn12-tn-a-va-tuan12tn-tu-22-06-den-29-06",
           "title": "Tuan12TN tu 22 06 den 29 06",
@@ -21116,7 +21726,7 @@
       ]
     },
     {
-      "id": "58",
+      "id": "59",
       "slug": "cn12-tn-b",
       "title": "Chúa Nhật Thứ 12 Thường Niên - Năm B",
       "subtitle": "Mùa Thường Niên / Năm B",
@@ -21326,7 +21936,7 @@
       ]
     },
     {
-      "id": "59",
+      "id": "60",
       "slug": "cn13-tn-a-va-tuan13tn-tu-28-06-den-04-07",
       "title": "CN13 TN A va Tuan13TN tu 28 06 den 04 07",
       "subtitle": "Thiết kế phụng vụ",
@@ -21340,7 +21950,7 @@
       "photos": [],
       "children": [
         {
-          "id": "59.01",
+          "id": "60.01",
           "slug": "cn13-tn-a-va-tuan13tn-tu-28-06-den-04-07--06-28-vong-thanh-phero-phaolo",
           "parentSlug": "cn13-tn-a-va-tuan13tn-tu-28-06-den-04-07",
           "title": "06 28 Vong Thanh Phero Phaolo",
@@ -21434,7 +22044,7 @@
           ]
         },
         {
-          "id": "59.02",
+          "id": "60.02",
           "slug": "cn13-tn-a-va-tuan13tn-tu-28-06-den-04-07--06-29-thanh-phero-phaolo",
           "parentSlug": "cn13-tn-a-va-tuan13tn-tu-28-06-den-04-07",
           "title": "06 29 Thanh Phero Phaolo",
@@ -21541,7 +22151,7 @@
           ]
         },
         {
-          "id": "59.03",
+          "id": "60.03",
           "slug": "cn13-tn-a-va-tuan13tn-tu-28-06-den-04-07--cn13-tn-a",
           "parentSlug": "cn13-tn-a-va-tuan13tn-tu-28-06-den-04-07",
           "title": "Chúa Nhật Thứ 13 Thường Niên - Năm A",
@@ -21726,7 +22336,7 @@
           ]
         },
         {
-          "id": "59.04",
+          "id": "60.04",
           "slug": "cn13-tn-a-va-tuan13tn-tu-28-06-den-04-07--tuan13tn-tu-28-06-den-04-07",
           "parentSlug": "cn13-tn-a-va-tuan13tn-tu-28-06-den-04-07",
           "title": "Tuan13TN tu 28 06 den 04 07",
@@ -22173,7 +22783,7 @@
       ]
     },
     {
-      "id": "60",
+      "id": "61",
       "slug": "cn13-tn-b",
       "title": "Chúa Nhật Thứ 13 Thường Niên - Năm B",
       "subtitle": "Mùa Thường Niên / Năm B",
@@ -22266,7 +22876,7 @@
       ]
     },
     {
-      "id": "61",
+      "id": "62",
       "slug": "cn14-tn-a-va-tuan14tn-tu-05-07-den-11-07",
       "title": "CN14 TN A va Tuan14TN tu 05 07 den 11 07",
       "subtitle": "Thiết kế phụng vụ",
@@ -22280,7 +22890,7 @@
       "photos": [],
       "children": [
         {
-          "id": "61.01",
+          "id": "62.01",
           "slug": "cn14-tn-a-va-tuan14tn-tu-05-07-den-11-07--cn14-tn-a",
           "parentSlug": "cn14-tn-a-va-tuan14tn-tu-05-07-den-11-07",
           "title": "Chúa Nhật Thứ 14 Thường Niên - Năm A",
@@ -22426,7 +23036,7 @@
           ]
         },
         {
-          "id": "61.02",
+          "id": "62.02",
           "slug": "cn14-tn-a-va-tuan14tn-tu-05-07-den-11-07--tuan14tn-tu-05-07-den-11-07",
           "parentSlug": "cn14-tn-a-va-tuan14tn-tu-05-07-den-11-07",
           "title": "Tuan14TN tu 05 07 den 11 07",
@@ -22678,7 +23288,7 @@
       ]
     },
     {
-      "id": "62",
+      "id": "63",
       "slug": "cn14-tn-b",
       "title": "Chúa Nhật Thứ 14 Thường Niên - Năm B",
       "subtitle": "Mùa Thường Niên / Năm B",
@@ -22732,7 +23342,7 @@
       ]
     },
     {
-      "id": "63",
+      "id": "64",
       "slug": "cn14-tn-c-va-tuan14tn-tu-07-07-den-12-07",
       "title": "CN14 TN C va Tuan14TN tu 07 07 den 12 07",
       "subtitle": "Thiết kế phụng vụ",
@@ -22746,7 +23356,7 @@
       "photos": [],
       "children": [
         {
-          "id": "63.01",
+          "id": "64.01",
           "slug": "cn14-tn-c-va-tuan14tn-tu-07-07-den-12-07--cn14-tn-c",
           "parentSlug": "cn14-tn-c-va-tuan14tn-tu-07-07-den-12-07",
           "title": "Chúa Nhật Thứ 14 Thường Niên - Năm C",
@@ -22879,7 +23489,7 @@
           ]
         },
         {
-          "id": "63.02",
+          "id": "64.02",
           "slug": "cn14-tn-c-va-tuan14tn-tu-07-07-den-12-07--tuan14tn-tu-07-07-den-12-07",
           "parentSlug": "cn14-tn-c-va-tuan14tn-tu-07-07-den-12-07",
           "title": "Tuan14TN tu 07 07 den 12 07",
@@ -23105,7 +23715,7 @@
       ]
     },
     {
-      "id": "64",
+      "id": "65",
       "slug": "cn15-tn-a-va-tuan15tn-tu-12-07-den-18-07",
       "title": "CN15 TN A va Tuan15TN tu 12 07 den 18 07",
       "subtitle": "Thiết kế phụng vụ",
@@ -23119,7 +23729,7 @@
       "photos": [],
       "children": [
         {
-          "id": "64.01",
+          "id": "65.01",
           "slug": "cn15-tn-a-va-tuan15tn-tu-12-07-den-18-07--cn15-tn-a",
           "parentSlug": "cn15-tn-a-va-tuan15tn-tu-12-07-den-18-07",
           "title": "Chúa Nhật Thứ 15 Thường Niên - Năm A",
@@ -23304,7 +23914,7 @@
           ]
         },
         {
-          "id": "64.02",
+          "id": "65.02",
           "slug": "cn15-tn-a-va-tuan15tn-tu-12-07-den-18-07--tuan15tn-tu-12-07-den-18-07",
           "parentSlug": "cn15-tn-a-va-tuan15tn-tu-12-07-den-18-07",
           "title": "Tuan15TN tu 12 07 den 18 07",
@@ -23582,7 +24192,7 @@
       ]
     },
     {
-      "id": "65",
+      "id": "66",
       "slug": "cn15-tn-b",
       "title": "Chúa Nhật Thứ 15 Thường Niên - Năm B",
       "subtitle": "Mùa Thường Niên / Năm B",
@@ -23636,7 +24246,7 @@
       ]
     },
     {
-      "id": "66",
+      "id": "67",
       "slug": "cn15-tn-c-va-tuan15tn-tu-14-07-den-19-07",
       "title": "CN15 TN C va Tuan15TN tu 14 07 den 19 07",
       "subtitle": "Thiết kế phụng vụ",
@@ -23650,7 +24260,7 @@
       "photos": [],
       "children": [
         {
-          "id": "66.01",
+          "id": "67.01",
           "slug": "cn15-tn-c-va-tuan15tn-tu-14-07-den-19-07--cn15-tn-c",
           "parentSlug": "cn15-tn-c-va-tuan15tn-tu-14-07-den-19-07",
           "title": "Chúa Nhật Thứ 15 Thường Niên - Năm C",
@@ -23861,7 +24471,7 @@
           ]
         },
         {
-          "id": "66.02",
+          "id": "67.02",
           "slug": "cn15-tn-c-va-tuan15tn-tu-14-07-den-19-07--tuan15tn-tu-14-07-den-19-07",
           "parentSlug": "cn15-tn-c-va-tuan15tn-tu-14-07-den-19-07",
           "title": "Tuan15TN tu 14 07 den 19 07",
@@ -24113,7 +24723,7 @@
       ]
     },
     {
-      "id": "67",
+      "id": "68",
       "slug": "cn16-tn-a-va-tuan16tn-tu-19-07-den-25-07",
       "title": "CN16 TN A va Tuan16TN tu 19 07 den 25 07",
       "subtitle": "Thiết kế phụng vụ",
@@ -24127,7 +24737,7 @@
       "photos": [],
       "children": [
         {
-          "id": "67.01",
+          "id": "68.01",
           "slug": "cn16-tn-a-va-tuan16tn-tu-19-07-den-25-07--cn16-tn-a",
           "parentSlug": "cn16-tn-a-va-tuan16tn-tu-19-07-den-25-07",
           "title": "Chúa Nhật Thứ 16 Thường Niên - Năm A",
@@ -24312,7 +24922,7 @@
           ]
         },
         {
-          "id": "67.02",
+          "id": "68.02",
           "slug": "cn16-tn-a-va-tuan16tn-tu-19-07-den-25-07--tuan16tn-tu-19-07-den-25-07",
           "parentSlug": "cn16-tn-a-va-tuan16tn-tu-19-07-den-25-07",
           "title": "Tuan16TN tu 19 07 den 25 07",
@@ -24668,7 +25278,7 @@
       ]
     },
     {
-      "id": "68",
+      "id": "69",
       "slug": "cn16-tn-b",
       "title": "Chúa Nhật Thứ 16 Thường Niên - Năm B",
       "subtitle": "Mùa Thường Niên / Năm B",
@@ -24722,7 +25332,7 @@
       ]
     },
     {
-      "id": "69",
+      "id": "70",
       "slug": "cn16-tn-c-va-tuan16tn-tu-21-07-den-26-07",
       "title": "CN16 TN C va Tuan16TN tu 21 07 den 26 07",
       "subtitle": "Thiết kế phụng vụ",
@@ -24736,7 +25346,7 @@
       "photos": [],
       "children": [
         {
-          "id": "69.01",
+          "id": "70.01",
           "slug": "cn16-tn-c-va-tuan16tn-tu-21-07-den-26-07--cn16-tn-c",
           "parentSlug": "cn16-tn-c-va-tuan16tn-tu-21-07-den-26-07",
           "title": "Chúa Nhật Thứ 16 Thường Niên - Năm C",
@@ -24986,7 +25596,7 @@
           ]
         },
         {
-          "id": "69.02",
+          "id": "70.02",
           "slug": "cn16-tn-c-va-tuan16tn-tu-21-07-den-26-07--tuan16tn-tu-21-07-den-26-07",
           "parentSlug": "cn16-tn-c-va-tuan16tn-tu-21-07-den-26-07",
           "title": "Tuan16TN tu 21 07 den 26 07",
@@ -25290,7 +25900,7 @@
       ]
     },
     {
-      "id": "70",
+      "id": "71",
       "slug": "cn17-tn-a-va-tuan17tn-tu-26-07-den-01-08",
       "title": "CN17 TN A va Tuan17TN tu 26 07 den 01 08",
       "subtitle": "Thiết kế phụng vụ",
@@ -25304,7 +25914,7 @@
       "photos": [],
       "children": [
         {
-          "id": "70.01",
+          "id": "71.01",
           "slug": "cn17-tn-a-va-tuan17tn-tu-26-07-den-01-08--cn17-tn-a",
           "parentSlug": "cn17-tn-a-va-tuan17tn-tu-26-07-den-01-08",
           "title": "Chúa Nhật Thứ 17 Thường Niên - Năm A",
@@ -25489,7 +26099,7 @@
           ]
         },
         {
-          "id": "70.02",
+          "id": "71.02",
           "slug": "cn17-tn-a-va-tuan17tn-tu-26-07-den-01-08--tuan17tn-tu-26-07-den-01-08",
           "parentSlug": "cn17-tn-a-va-tuan17tn-tu-26-07-den-01-08",
           "title": "Tuan17TN tu 26 07 den 01 08",
@@ -25871,7 +26481,7 @@
       ]
     },
     {
-      "id": "71",
+      "id": "72",
       "slug": "cn17-tn-b",
       "title": "Chúa Nhật Thứ 17 Thường Niên - Năm B",
       "subtitle": "Mùa Thường Niên / Năm B",
@@ -25925,7 +26535,7 @@
       ]
     },
     {
-      "id": "72",
+      "id": "73",
       "slug": "cn17-tn-c-va-tuan17tn-tu-28-07-den-02-08",
       "title": "CN17 TN C va Tuan17TN tu 28 07 den 02 08",
       "subtitle": "Thiết kế phụng vụ",
@@ -25939,7 +26549,7 @@
       "photos": [],
       "children": [
         {
-          "id": "72.01",
+          "id": "73.01",
           "slug": "cn17-tn-c-va-tuan17tn-tu-28-07-den-02-08--cn17-tn-c",
           "parentSlug": "cn17-tn-c-va-tuan17tn-tu-28-07-den-02-08",
           "title": "Chúa Nhật Thứ 17 Thường Niên - Năm C",
@@ -26072,7 +26682,7 @@
           ]
         },
         {
-          "id": "72.02",
+          "id": "73.02",
           "slug": "cn17-tn-c-va-tuan17tn-tu-28-07-den-02-08--tuan17tn-tu-28-07-den-02-08",
           "parentSlug": "cn17-tn-c-va-tuan17tn-tu-28-07-den-02-08",
           "title": "Tuan17TN tu 28 07 den 02 08",
@@ -26428,7 +27038,7 @@
       ]
     },
     {
-      "id": "73",
+      "id": "74",
       "slug": "cn18-tn-a-va-tuan18tn-tu-02-08-den-08-08",
       "title": "CN18 TN A va Tuan18TN tu 02 08 den 08 08",
       "subtitle": "Thiết kế phụng vụ",
@@ -26442,7 +27052,7 @@
       "photos": [],
       "children": [
         {
-          "id": "73.01",
+          "id": "74.01",
           "slug": "cn18-tn-a-va-tuan18tn-tu-02-08-den-08-08--cn18-tn-a",
           "parentSlug": "cn18-tn-a-va-tuan18tn-tu-02-08-den-08-08",
           "title": "Chúa Nhật Thứ 18 Thường Niên - Năm A",
@@ -26627,7 +27237,7 @@
           ]
         },
         {
-          "id": "73.02",
+          "id": "74.02",
           "slug": "cn18-tn-a-va-tuan18tn-tu-02-08-den-08-08--tuan18tn-tu-02-08-den-08-08",
           "parentSlug": "cn18-tn-a-va-tuan18tn-tu-02-08-den-08-08",
           "title": "Tuan18TN tu 02 08 den 08 08",
@@ -26931,7 +27541,7 @@
       ]
     },
     {
-      "id": "74",
+      "id": "75",
       "slug": "cn18-tn-b",
       "title": "Chúa Nhật Thứ 18 Thường Niên - Năm B",
       "subtitle": "Mùa Thường Niên / Năm B",
@@ -26985,7 +27595,7 @@
       ]
     },
     {
-      "id": "75",
+      "id": "76",
       "slug": "cn18-tn-c-va-tuan18tn-tu-04-08-den-09-08",
       "title": "CN18 TN C va Tuan18TN tu 04 08 den 09 08",
       "subtitle": "Thiết kế phụng vụ",
@@ -26999,7 +27609,7 @@
       "photos": [],
       "children": [
         {
-          "id": "75.01",
+          "id": "76.01",
           "slug": "cn18-tn-c-va-tuan18tn-tu-04-08-den-09-08--cn18-tn-c",
           "parentSlug": "cn18-tn-c-va-tuan18tn-tu-04-08-den-09-08",
           "title": "Chúa Nhật Thứ 18 Thường Niên - Năm C",
@@ -27132,7 +27742,7 @@
           ]
         },
         {
-          "id": "75.02",
+          "id": "76.02",
           "slug": "cn18-tn-c-va-tuan18tn-tu-04-08-den-09-08--tuan18tn-tu-04-08-den-09-08",
           "parentSlug": "cn18-tn-c-va-tuan18tn-tu-04-08-den-09-08",
           "title": "Tuan18TN tu 04 08 den 09 08",
@@ -27462,7 +28072,7 @@
       ]
     },
     {
-      "id": "76",
+      "id": "77",
       "slug": "cn19-tn-a-va-tuan19tn-tu-09-08-den-15-08",
       "title": "CN19 TN A va Tuan19TN tu 09 08 den 15 08",
       "subtitle": "Thiết kế phụng vụ",
@@ -27476,7 +28086,7 @@
       "photos": [],
       "children": [
         {
-          "id": "76.01",
+          "id": "77.01",
           "slug": "cn19-tn-a-va-tuan19tn-tu-09-08-den-15-08--cn19-tn-a",
           "parentSlug": "cn19-tn-a-va-tuan19tn-tu-09-08-den-15-08",
           "title": "Chúa Nhật Thứ 19 Thường Niên - Năm A",
@@ -27700,7 +28310,7 @@
           ]
         },
         {
-          "id": "76.02",
+          "id": "77.02",
           "slug": "cn19-tn-a-va-tuan19tn-tu-09-08-den-15-08--tuan19tn-tu-09-08-den-15-08",
           "parentSlug": "cn19-tn-a-va-tuan19tn-tu-09-08-den-15-08",
           "title": "Tuan19TN tu 09 08 den 15 08",
@@ -28017,7 +28627,7 @@
       ]
     },
     {
-      "id": "77",
+      "id": "78",
       "slug": "cn19-tn-b",
       "title": "Chúa Nhật Thứ 19 Thường Niên - Năm B",
       "subtitle": "Mùa Thường Niên / Năm B",
@@ -28071,7 +28681,7 @@
       ]
     },
     {
-      "id": "78",
+      "id": "79",
       "slug": "cn19-tn-c-va-tuan19tn-tu-11-08-den-16-08",
       "title": "CN19 TN C va Tuan19TN tu 11 08 den 16 08",
       "subtitle": "Thiết kế phụng vụ",
@@ -28085,7 +28695,7 @@
       "photos": [],
       "children": [
         {
-          "id": "78.01",
+          "id": "79.01",
           "slug": "cn19-tn-c-va-tuan19tn-tu-11-08-den-16-08--cn19-tn-c",
           "parentSlug": "cn19-tn-c-va-tuan19tn-tu-11-08-den-16-08",
           "title": "Chúa Nhật Thứ 19 Thường Niên - Năm C",
@@ -28257,7 +28867,7 @@
           ]
         },
         {
-          "id": "78.02",
+          "id": "79.02",
           "slug": "cn19-tn-c-va-tuan19tn-tu-11-08-den-16-08--tuan19tn-tu-11-08-den-16-08",
           "parentSlug": "cn19-tn-c-va-tuan19tn-tu-11-08-den-16-08",
           "title": "Tuan19TN tu 11 08 den 16 08",
@@ -28574,7 +29184,7 @@
       ]
     },
     {
-      "id": "79",
+      "id": "80",
       "slug": "cn20-tn-a-va-tuan20tn-tu-16-08-den-22-08",
       "title": "CN20 TN A va Tuan20TN tu 16 08 den 22 08",
       "subtitle": "Thiết kế phụng vụ",
@@ -28588,7 +29198,7 @@
       "photos": [],
       "children": [
         {
-          "id": "79.01",
+          "id": "80.01",
           "slug": "cn20-tn-a-va-tuan20tn-tu-16-08-den-22-08--cn20-tn-a",
           "parentSlug": "cn20-tn-a-va-tuan20tn-tu-16-08-den-22-08",
           "title": "Chúa Nhật Thứ 20 Thường Niên - Năm A",
@@ -28773,7 +29383,7 @@
           ]
         },
         {
-          "id": "79.02",
+          "id": "80.02",
           "slug": "cn20-tn-a-va-tuan20tn-tu-16-08-den-22-08--tuan20tn-tu-16-08-den-22-08",
           "parentSlug": "cn20-tn-a-va-tuan20tn-tu-16-08-den-22-08",
           "title": "Tuan20TN tu 16 08 den 22 08",
@@ -29090,7 +29700,7 @@
       ]
     },
     {
-      "id": "80",
+      "id": "81",
       "slug": "cn20-tn-b",
       "title": "Chúa Nhật Thứ 20 Thường Niên - Năm B",
       "subtitle": "Mùa Thường Niên / Năm B",
@@ -29144,7 +29754,7 @@
       ]
     },
     {
-      "id": "81",
+      "id": "82",
       "slug": "cn20-tn-c-va-tuan20tn-tu-18-08-den-23-08",
       "title": "CN20 TN C va Tuan20TN tu 18 08 den 23 08",
       "subtitle": "Thiết kế phụng vụ",
@@ -29158,7 +29768,7 @@
       "photos": [],
       "children": [
         {
-          "id": "81.01",
+          "id": "82.01",
           "slug": "cn20-tn-c-va-tuan20tn-tu-18-08-den-23-08--cn20-tn-c",
           "parentSlug": "cn20-tn-c-va-tuan20tn-tu-18-08-den-23-08",
           "title": "Chúa Nhật Thứ 20 Thường Niên - Năm C",
@@ -29291,7 +29901,7 @@
           ]
         },
         {
-          "id": "81.02",
+          "id": "82.02",
           "slug": "cn20-tn-c-va-tuan20tn-tu-18-08-den-23-08--tuan20tn-tu-18-08-den-23-08",
           "parentSlug": "cn20-tn-c-va-tuan20tn-tu-18-08-den-23-08",
           "title": "Tuan20TN tu 18 08 den 23 08",
@@ -29582,7 +30192,7 @@
       ]
     },
     {
-      "id": "82",
+      "id": "83",
       "slug": "cn21-tn-a-va-tuan21tn-tu-23-08-den-29-08",
       "title": "CN21 TN A va Tuan21TN tu 23 08 den 29 08",
       "subtitle": "Thiết kế phụng vụ",
@@ -29596,7 +30206,7 @@
       "photos": [],
       "children": [
         {
-          "id": "82.01",
+          "id": "83.01",
           "slug": "cn21-tn-a-va-tuan21tn-tu-23-08-den-29-08--cn21-tn-a",
           "parentSlug": "cn21-tn-a-va-tuan21tn-tu-23-08-den-29-08",
           "title": "Chúa Nhật Thứ 21 Thường Niên - Năm A",
@@ -29820,7 +30430,7 @@
           ]
         },
         {
-          "id": "82.02",
+          "id": "83.02",
           "slug": "cn21-tn-a-va-tuan21tn-tu-23-08-den-29-08--tuan21tn-tu-23-08-den-29-08",
           "parentSlug": "cn21-tn-a-va-tuan21tn-tu-23-08-den-29-08",
           "title": "Tuan21TN tu 23 08 den 29 08",
@@ -30150,7 +30760,7 @@
       ]
     },
     {
-      "id": "83",
+      "id": "84",
       "slug": "cn21-tn-b",
       "title": "Chúa Nhật Thứ 21 Thường Niên - Năm B",
       "subtitle": "Mùa Thường Niên / Năm B",
@@ -30204,7 +30814,7 @@
       ]
     },
     {
-      "id": "84",
+      "id": "85",
       "slug": "cn21-tn-c-va-tuan21tn-tu-25-08-den-30-08",
       "title": "CN21 TN C va Tuan21TN tu 25 08 den 30 08",
       "subtitle": "Thiết kế phụng vụ",
@@ -30218,7 +30828,7 @@
       "photos": [],
       "children": [
         {
-          "id": "84.01",
+          "id": "85.01",
           "slug": "cn21-tn-c-va-tuan21tn-tu-25-08-den-30-08--cn21-tn-c",
           "parentSlug": "cn21-tn-c-va-tuan21tn-tu-25-08-den-30-08",
           "title": "Chúa Nhật Thứ 21 Thường Niên - Năm C",
@@ -30351,7 +30961,7 @@
           ]
         },
         {
-          "id": "84.02",
+          "id": "85.02",
           "slug": "cn21-tn-c-va-tuan21tn-tu-25-08-den-30-08--tuan21tn-tu-25-08-den-30-08",
           "parentSlug": "cn21-tn-c-va-tuan21tn-tu-25-08-den-30-08",
           "title": "Tuan21TN tu 25 08 den 30 08",
@@ -30629,7 +31239,7 @@
       ]
     },
     {
-      "id": "85",
+      "id": "86",
       "slug": "cn22-tn-a-va-tuan22tn-tu-30-08-den-05-09",
       "title": "CN22 TN A va Tuan22TN tu 30 08 den 05 09",
       "subtitle": "Thiết kế phụng vụ",
@@ -30643,7 +31253,7 @@
       "photos": [],
       "children": [
         {
-          "id": "85.01",
+          "id": "86.01",
           "slug": "cn22-tn-a-va-tuan22tn-tu-30-08-den-05-09--cn22-tn-a",
           "parentSlug": "cn22-tn-a-va-tuan22tn-tu-30-08-den-05-09",
           "title": "Chúa Nhật Thứ 22 Thường Niên - Năm A",
@@ -30880,7 +31490,7 @@
           ]
         },
         {
-          "id": "85.02",
+          "id": "86.02",
           "slug": "cn22-tn-a-va-tuan22tn-tu-30-08-den-05-09--tuan22tn-tu-30-08-den-05-09",
           "parentSlug": "cn22-tn-a-va-tuan22tn-tu-30-08-den-05-09",
           "title": "Tuan22TN tu 30 08 den 05 09",
@@ -31106,7 +31716,7 @@
       ]
     },
     {
-      "id": "86",
+      "id": "87",
       "slug": "cn22-tn-b",
       "title": "Chúa Nhật Thứ 22 Thường Niên - Năm B",
       "subtitle": "Mùa Thường Niên / Năm B",
@@ -31160,7 +31770,7 @@
       ]
     },
     {
-      "id": "87",
+      "id": "88",
       "slug": "cn22-tn-c-va-tuan22tn-tu-01-09-den-06-09",
       "title": "CN22 TN C va Tuan22TN tu 01 09 den 06 09",
       "subtitle": "Thiết kế phụng vụ",
@@ -31174,7 +31784,7 @@
       "photos": [],
       "children": [
         {
-          "id": "87.01",
+          "id": "88.01",
           "slug": "cn22-tn-c-va-tuan22tn-tu-01-09-den-06-09--cn22-tn-c",
           "parentSlug": "cn22-tn-c-va-tuan22tn-tu-01-09-den-06-09",
           "title": "Chúa Nhật Thứ 22 Thường Niên - Năm C",
@@ -31320,7 +31930,7 @@
           ]
         },
         {
-          "id": "87.02",
+          "id": "88.02",
           "slug": "cn22-tn-c-va-tuan22tn-tu-01-09-den-06-09--tuan22tn-tu-01-09-den-06-09",
           "parentSlug": "cn22-tn-c-va-tuan22tn-tu-01-09-den-06-09",
           "title": "Tuan22TN tu 01 09 den 06 09",
@@ -31546,7 +32156,7 @@
       ]
     },
     {
-      "id": "88",
+      "id": "89",
       "slug": "cn23-tn-a-va-tuan23tn-tu-06-09-den-12-09",
       "title": "CN23 TN A va Tuan23TN tu 06 09 den 12 09",
       "subtitle": "Thiết kế phụng vụ",
@@ -31560,7 +32170,7 @@
       "photos": [],
       "children": [
         {
-          "id": "88.01",
+          "id": "89.01",
           "slug": "cn23-tn-a-va-tuan23tn-tu-06-09-den-12-09--cn23-tn-a",
           "parentSlug": "cn23-tn-a-va-tuan23tn-tu-06-09-den-12-09",
           "title": "Chúa Nhật Thứ 23 Thường Niên - Năm A",
@@ -31745,7 +32355,7 @@
           ]
         },
         {
-          "id": "88.02",
+          "id": "89.02",
           "slug": "cn23-tn-a-va-tuan23tn-tu-06-09-den-12-09--khai-giang-giao-ly-2026",
           "parentSlug": "cn23-tn-a-va-tuan23tn-tu-06-09-den-12-09",
           "title": "Khai Giang Giao Ly 2026",
@@ -31787,7 +32397,7 @@
           ]
         },
         {
-          "id": "88.03",
+          "id": "89.03",
           "slug": "cn23-tn-a-va-tuan23tn-tu-06-09-den-12-09--tuan23tn-tu-06-09-den-12-09",
           "parentSlug": "cn23-tn-a-va-tuan23tn-tu-06-09-den-12-09",
           "title": "Tuan23TN tu 06 09 den 12 09",
@@ -32117,7 +32727,7 @@
       ]
     },
     {
-      "id": "89",
+      "id": "90",
       "slug": "cn23-tn-b",
       "title": "Chúa Nhật Thứ 23 Thường Niên - Năm B",
       "subtitle": "Mùa Thường Niên / Năm B",
@@ -32171,7 +32781,7 @@
       ]
     },
     {
-      "id": "90",
+      "id": "91",
       "slug": "cn23-tn-c-va-tuan23tn-tu-08-09-den-13-09",
       "title": "CN23 TN C va Tuan23TN tu 08 09 den 13 09",
       "subtitle": "Thiết kế phụng vụ",
@@ -32185,7 +32795,7 @@
       "photos": [],
       "children": [
         {
-          "id": "90.01",
+          "id": "91.01",
           "slug": "cn23-tn-c-va-tuan23tn-tu-08-09-den-13-09--cn23-tn-c",
           "parentSlug": "cn23-tn-c-va-tuan23tn-tu-08-09-den-13-09",
           "title": "Chúa Nhật Thứ 23 Thường Niên - Năm C",
@@ -32357,7 +32967,7 @@
           ]
         },
         {
-          "id": "90.02",
+          "id": "91.02",
           "slug": "cn23-tn-c-va-tuan23tn-tu-08-09-den-13-09--tuan23tn-tu-08-09-den-13-09",
           "parentSlug": "cn23-tn-c-va-tuan23tn-tu-08-09-den-13-09",
           "title": "Tuan23TN tu 08 09 den 13 09",
@@ -32661,7 +33271,7 @@
       ]
     },
     {
-      "id": "91",
+      "id": "92",
       "slug": "cn24-tn-a-va-tuan24tn-tu-13-09-den-19-09",
       "title": "CN24 TN A va Tuan24TN tu 13 09 den 19 09",
       "subtitle": "Thiết kế phụng vụ",
@@ -32675,7 +33285,7 @@
       "photos": [],
       "children": [
         {
-          "id": "91.01",
+          "id": "92.01",
           "slug": "cn24-tn-a-va-tuan24tn-tu-13-09-den-19-09--cn24-tn-a",
           "parentSlug": "cn24-tn-a-va-tuan24tn-tu-13-09-den-19-09",
           "title": "Chúa Nhật Thứ 24 Thường Niên - Năm A",
@@ -32860,7 +33470,7 @@
           ]
         },
         {
-          "id": "91.02",
+          "id": "92.02",
           "slug": "cn24-tn-a-va-tuan24tn-tu-13-09-den-19-09--tuan24tn-tu-13-09-den-19-09",
           "parentSlug": "cn24-tn-a-va-tuan24tn-tu-13-09-den-19-09",
           "title": "Tuan24TN tu 13 09 den 19 09",
@@ -33255,7 +33865,7 @@
       ]
     },
     {
-      "id": "92",
+      "id": "93",
       "slug": "cn24-tn-b",
       "title": "Chúa Nhật Thứ 24 Thường Niên - Năm B",
       "subtitle": "Mùa Thường Niên / Năm B",
@@ -33309,7 +33919,7 @@
       ]
     },
     {
-      "id": "93",
+      "id": "94",
       "slug": "cn24-tn-c-va-tuan24tn-tu-15-09-den-20-09",
       "title": "CN24 TN C va Tuan24TN tu 15 09 den 20 09",
       "subtitle": "Thiết kế phụng vụ",
@@ -33323,7 +33933,7 @@
       "photos": [],
       "children": [
         {
-          "id": "93.01",
+          "id": "94.01",
           "slug": "cn24-tn-c-va-tuan24tn-tu-15-09-den-20-09--cn24-tn-c",
           "parentSlug": "cn24-tn-c-va-tuan24tn-tu-15-09-den-20-09",
           "title": "Chúa Nhật Thứ 24 Thường Niên - Năm C",
@@ -33378,7 +33988,7 @@
           ]
         },
         {
-          "id": "93.02",
+          "id": "94.02",
           "slug": "cn24-tn-c-va-tuan24tn-tu-15-09-den-20-09--le-suy-ton-thanh-gia",
           "parentSlug": "cn24-tn-c-va-tuan24tn-tu-15-09-den-20-09",
           "title": "Le Suy Ton Thanh Gia",
@@ -33511,7 +34121,7 @@
           ]
         },
         {
-          "id": "93.03",
+          "id": "94.03",
           "slug": "cn24-tn-c-va-tuan24tn-tu-15-09-den-20-09--tuan24tn-tu-15-09-den-20-09",
           "parentSlug": "cn24-tn-c-va-tuan24tn-tu-15-09-den-20-09",
           "title": "Tuan24TN tu 15 09 den 20 09",
@@ -33841,7 +34451,7 @@
       ]
     },
     {
-      "id": "94",
+      "id": "95",
       "slug": "cn25-tn-a-va-tuan25tn-tu-20-09-den-26-09",
       "title": "CN25 TN A va Tuan25TN tu 20 09 den 26 09",
       "subtitle": "Thiết kế phụng vụ",
@@ -33855,7 +34465,7 @@
       "photos": [],
       "children": [
         {
-          "id": "94.01",
+          "id": "95.01",
           "slug": "cn25-tn-a-va-tuan25tn-tu-20-09-den-26-09--cn25-tn-a",
           "parentSlug": "cn25-tn-a-va-tuan25tn-tu-20-09-den-26-09",
           "title": "Chúa Nhật Thứ 25 Thường Niên - Năm A",
@@ -34040,7 +34650,7 @@
           ]
         },
         {
-          "id": "94.02",
+          "id": "95.02",
           "slug": "cn25-tn-a-va-tuan25tn-tu-20-09-den-26-09--tuan25tn-tu-20-09-den-26-09",
           "parentSlug": "cn25-tn-a-va-tuan25tn-tu-20-09-den-26-09",
           "title": "Tuan25TN tu 20 09 den 26 09",
@@ -34344,7 +34954,7 @@
       ]
     },
     {
-      "id": "95",
+      "id": "96",
       "slug": "cn25-tn-b",
       "title": "Chúa Nhật Thứ 25 Thường Niên - Năm B",
       "subtitle": "Mùa Thường Niên / Năm B",
@@ -34398,7 +35008,7 @@
       ]
     },
     {
-      "id": "96",
+      "id": "97",
       "slug": "cn25-tn-c-va-tuan25tn-tu-22-09-den-27-09",
       "title": "CN25 TN C va Tuan25TN tu 22 09 den 27 09",
       "subtitle": "Thiết kế phụng vụ",
@@ -34412,7 +35022,7 @@
       "photos": [],
       "children": [
         {
-          "id": "96.01",
+          "id": "97.01",
           "slug": "cn25-tn-c-va-tuan25tn-tu-22-09-den-27-09--cn25-tn-c",
           "parentSlug": "cn25-tn-c-va-tuan25tn-tu-22-09-den-27-09",
           "title": "Chúa Nhật Thứ 25 Thường Niên - Năm C",
@@ -34545,7 +35155,7 @@
           ]
         },
         {
-          "id": "96.02",
+          "id": "97.02",
           "slug": "cn25-tn-c-va-tuan25tn-tu-22-09-den-27-09--cn25-tn-c-thieunhi",
           "parentSlug": "cn25-tn-c-va-tuan25tn-tu-22-09-den-27-09",
           "title": "CN25 TN C ThieuNhi",
@@ -34717,7 +35327,7 @@
           ]
         },
         {
-          "id": "96.03",
+          "id": "97.03",
           "slug": "cn25-tn-c-va-tuan25tn-tu-22-09-den-27-09--tuan25tn-tu-22-09-den-27-09",
           "parentSlug": "cn25-tn-c-va-tuan25tn-tu-22-09-den-27-09",
           "title": "Tuan25TN tu 22 09 den 27 09",
@@ -34969,7 +35579,7 @@
       ]
     },
     {
-      "id": "97",
+      "id": "98",
       "slug": "cn26-tn-a-va-tuan26tn-tu-27-09-den-03-10",
       "title": "CN26 TN A va Tuan26TN tu 27 09 den 03 10",
       "subtitle": "Thiết kế phụng vụ",
@@ -34983,7 +35593,7 @@
       "photos": [],
       "children": [
         {
-          "id": "97.01",
+          "id": "98.01",
           "slug": "cn26-tn-a-va-tuan26tn-tu-27-09-den-03-10--cn26-tn-a",
           "parentSlug": "cn26-tn-a-va-tuan26tn-tu-27-09-den-03-10",
           "title": "Chúa Nhật Thứ 26 Thường Niên - Năm A",
@@ -35168,7 +35778,7 @@
           ]
         },
         {
-          "id": "97.02",
+          "id": "98.02",
           "slug": "cn26-tn-a-va-tuan26tn-tu-27-09-den-03-10--tuan26tn-tu-27-09-den-03-10",
           "parentSlug": "cn26-tn-a-va-tuan26tn-tu-27-09-den-03-10",
           "title": "Tuan26TN tu 27 09 den 03 10",
@@ -35524,7 +36134,7 @@
       ]
     },
     {
-      "id": "98",
+      "id": "99",
       "slug": "cn26-tn-b",
       "title": "Chúa Nhật Thứ 26 Thường Niên - Năm B",
       "subtitle": "Mùa Thường Niên / Năm B",
@@ -35578,7 +36188,7 @@
       ]
     },
     {
-      "id": "99",
+      "id": "100",
       "slug": "cn26-tn-c-va-tuan26tn-tu-29-09-den-04-10",
       "title": "CN26 TN C va Tuan26TN tu 29 09 den 04 10",
       "subtitle": "Thiết kế phụng vụ",
@@ -35592,7 +36202,7 @@
       "photos": [],
       "children": [
         {
-          "id": "99.01",
+          "id": "100.01",
           "slug": "cn26-tn-c-va-tuan26tn-tu-29-09-den-04-10--cn26-tn-c",
           "parentSlug": "cn26-tn-c-va-tuan26tn-tu-29-09-den-04-10",
           "title": "Chúa Nhật Thứ 26 Thường Niên - Năm C",
@@ -35764,7 +36374,7 @@
           ]
         },
         {
-          "id": "99.02",
+          "id": "100.02",
           "slug": "cn26-tn-c-va-tuan26tn-tu-29-09-den-04-10--cn26-tn-c-thieunhi",
           "parentSlug": "cn26-tn-c-va-tuan26tn-tu-29-09-den-04-10",
           "title": "CN26 TN C ThieuNhi",
@@ -35936,7 +36546,7 @@
           ]
         },
         {
-          "id": "99.03",
+          "id": "100.03",
           "slug": "cn26-tn-c-va-tuan26tn-tu-29-09-den-04-10--tuan26tn-tu-29-09-den-04-10",
           "parentSlug": "cn26-tn-c-va-tuan26tn-tu-29-09-den-04-10",
           "title": "Tuan26TN tu 29 09 den 04 10",
@@ -36240,7 +36850,7 @@
       ]
     },
     {
-      "id": "100",
+      "id": "101",
       "slug": "cn27-tn-a-va-tuan27tn-tu-04-10-den-10-10",
       "title": "CN27 TN A va Tuan27TN tu 04 10 den 10 10",
       "subtitle": "Thiết kế phụng vụ",
@@ -36254,7 +36864,7 @@
       "photos": [],
       "children": [
         {
-          "id": "100.01",
+          "id": "101.01",
           "slug": "cn27-tn-a-va-tuan27tn-tu-04-10-den-10-10--cn27-tn-a",
           "parentSlug": "cn27-tn-a-va-tuan27tn-tu-04-10-den-10-10",
           "title": "Chúa Nhật Thứ 27 Thường Niên - Năm A",
@@ -36400,7 +37010,7 @@
           ]
         },
         {
-          "id": "100.02",
+          "id": "101.02",
           "slug": "cn27-tn-a-va-tuan27tn-tu-04-10-den-10-10--duc-me-man-coi",
           "parentSlug": "cn27-tn-a-va-tuan27tn-tu-04-10-den-10-10",
           "title": "Duc Me Man Coi",
@@ -36962,7 +37572,7 @@
           ]
         },
         {
-          "id": "100.03",
+          "id": "101.03",
           "slug": "cn27-tn-a-va-tuan27tn-tu-04-10-den-10-10--tuan27tn-tu-04-10-den-10-10",
           "parentSlug": "cn27-tn-a-va-tuan27tn-tu-04-10-den-10-10",
           "title": "Tuan27TN tu 04 10 den 10 10",
@@ -37266,7 +37876,7 @@
       ]
     },
     {
-      "id": "101",
+      "id": "102",
       "slug": "cn27-tn-b-ducmemancoi",
       "title": "CN27 TN B DucMeManCoi",
       "subtitle": "Thiết kế phụng vụ",
@@ -37463,7 +38073,7 @@
       ]
     },
     {
-      "id": "102",
+      "id": "103",
       "slug": "cn27-tn-c-va-tuan27tn-tu-06-10-den-11-10",
       "title": "CN27 TN C va Tuan27TN tu 06 10 den 11 10",
       "subtitle": "Thiết kế phụng vụ",
@@ -37477,7 +38087,7 @@
       "photos": [],
       "children": [
         {
-          "id": "102.01",
+          "id": "103.01",
           "slug": "cn27-tn-c-va-tuan27tn-tu-06-10-den-11-10--cn-duc-me-man-coi",
           "parentSlug": "cn27-tn-c-va-tuan27tn-tu-06-10-den-11-10",
           "title": "CN Duc Me Man Coi",
@@ -37805,7 +38415,7 @@
           ]
         },
         {
-          "id": "102.02",
+          "id": "103.02",
           "slug": "cn27-tn-c-va-tuan27tn-tu-06-10-den-11-10--cn27-tn-c",
           "parentSlug": "cn27-tn-c-va-tuan27tn-tu-06-10-den-11-10",
           "title": "Chúa Nhật Thứ 27 Thường Niên - Năm C",
@@ -37860,7 +38470,7 @@
           ]
         },
         {
-          "id": "102.03",
+          "id": "103.03",
           "slug": "cn27-tn-c-va-tuan27tn-tu-06-10-den-11-10--trung-thu",
           "parentSlug": "cn27-tn-c-va-tuan27tn-tu-06-10-den-11-10",
           "title": "Trung Thu",
@@ -37902,7 +38512,7 @@
           ]
         },
         {
-          "id": "102.04",
+          "id": "103.04",
           "slug": "cn27-tn-c-va-tuan27tn-tu-06-10-den-11-10--tuan27tn-tu-06-10-den-11-10",
           "parentSlug": "cn27-tn-c-va-tuan27tn-tu-06-10-den-11-10",
           "title": "Tuan27TN tu 06 10 den 11 10",
@@ -38128,7 +38738,7 @@
       ]
     },
     {
-      "id": "103",
+      "id": "104",
       "slug": "cn28-tn-a-va-tuan28tn-tu-11-10-den-17-10",
       "title": "CN28 TN A va Tuan28TN tu 11 10 den 17 10",
       "subtitle": "Thiết kế phụng vụ",
@@ -38142,7 +38752,7 @@
       "photos": [],
       "children": [
         {
-          "id": "103.01",
+          "id": "104.01",
           "slug": "cn28-tn-a-va-tuan28tn-tu-11-10-den-17-10--cn28-tn-a",
           "parentSlug": "cn28-tn-a-va-tuan28tn-tu-11-10-den-17-10",
           "title": "Chúa Nhật Thứ 28 Thường Niên - Năm A",
@@ -38366,7 +38976,7 @@
           ]
         },
         {
-          "id": "103.02",
+          "id": "104.02",
           "slug": "cn28-tn-a-va-tuan28tn-tu-11-10-den-17-10--tuan28tn-tu-11-10-den-17-10",
           "parentSlug": "cn28-tn-a-va-tuan28tn-tu-11-10-den-17-10",
           "title": "Tuan28TN tu 11 10 den 17 10",
@@ -38696,7 +39306,7 @@
       ]
     },
     {
-      "id": "104",
+      "id": "105",
       "slug": "cn28-tn-b",
       "title": "Chúa Nhật Thứ 28 Thường Niên - Năm B",
       "subtitle": "Mùa Thường Niên / Năm B",
@@ -38828,7 +39438,7 @@
       ]
     },
     {
-      "id": "105",
+      "id": "106",
       "slug": "cn28-tn-c-va-tuan28tn-tu-13-10-den-18-10",
       "title": "CN28 TN C va Tuan28TN tu 13 10 den 18 10",
       "subtitle": "Thiết kế phụng vụ",
@@ -38842,7 +39452,7 @@
       "photos": [],
       "children": [
         {
-          "id": "105.01",
+          "id": "106.01",
           "slug": "cn28-tn-c-va-tuan28tn-tu-13-10-den-18-10--cn28-tn-c",
           "parentSlug": "cn28-tn-c-va-tuan28tn-tu-13-10-den-18-10",
           "title": "Chúa Nhật Thứ 28 Thường Niên - Năm C",
@@ -38975,7 +39585,7 @@
           ]
         },
         {
-          "id": "105.02",
+          "id": "106.02",
           "slug": "cn28-tn-c-va-tuan28tn-tu-13-10-den-18-10--cn28-tn-c-thieunhi",
           "parentSlug": "cn28-tn-c-va-tuan28tn-tu-13-10-den-18-10",
           "title": "CN28 TN C ThieuNhi",
@@ -39108,7 +39718,7 @@
           ]
         },
         {
-          "id": "105.03",
+          "id": "106.03",
           "slug": "cn28-tn-c-va-tuan28tn-tu-13-10-den-18-10--tuan28tn-tu-13-10-den-18-10",
           "parentSlug": "cn28-tn-c-va-tuan28tn-tu-13-10-den-18-10",
           "title": "Tuan28TN tu 13 10 den 18 10",
@@ -39412,7 +40022,7 @@
       ]
     },
     {
-      "id": "106",
+      "id": "107",
       "slug": "cn29-tn-a-va-tuan29tn-tu-18-10-den-24-10",
       "title": "CN29 TN A va Tuan29TN tu 18 10 den 24 10",
       "subtitle": "Thiết kế phụng vụ",
@@ -39426,7 +40036,7 @@
       "photos": [],
       "children": [
         {
-          "id": "106.01",
+          "id": "107.01",
           "slug": "cn29-tn-a-va-tuan29tn-tu-18-10-den-24-10--cn29-tn-a",
           "parentSlug": "cn29-tn-a-va-tuan29tn-tu-18-10-den-24-10",
           "title": "Chúa Nhật Thứ 29 Thường Niên - Năm A",
@@ -39520,7 +40130,7 @@
           ]
         },
         {
-          "id": "106.02",
+          "id": "107.02",
           "slug": "cn29-tn-a-va-tuan29tn-tu-18-10-den-24-10--khanh-nhat-truyen-giao-2026",
           "parentSlug": "cn29-tn-a-va-tuan29tn-tu-18-10-den-24-10",
           "title": "Khanh Nhat Truyen Giao 2026",
@@ -39718,7 +40328,7 @@
           ]
         },
         {
-          "id": "106.03",
+          "id": "107.03",
           "slug": "cn29-tn-a-va-tuan29tn-tu-18-10-den-24-10--tuan29tn-tu-18-10-den-24-10",
           "parentSlug": "cn29-tn-a-va-tuan29tn-tu-18-10-den-24-10",
           "title": "Tuan29TN tu 18 10 den 24 10",
@@ -40022,7 +40632,7 @@
       ]
     },
     {
-      "id": "107",
+      "id": "108",
       "slug": "cn29-tn-b-cn-truyen-giao-2024",
       "title": "CN29 TN B CN Truyen Giao 2024",
       "subtitle": "Thiết kế phụng vụ",
@@ -40154,7 +40764,7 @@
       ]
     },
     {
-      "id": "108",
+      "id": "109",
       "slug": "cn29-tn-c-va-tuan29tn-tu-20-10-den-25-10",
       "title": "CN29 TN C va Tuan29TN tu 20 10 den 25 10",
       "subtitle": "Thiết kế phụng vụ",
@@ -40168,7 +40778,7 @@
       "photos": [],
       "children": [
         {
-          "id": "108.01",
+          "id": "109.01",
           "slug": "cn29-tn-c-va-tuan29tn-tu-20-10-den-25-10--cn29-tn-c",
           "parentSlug": "cn29-tn-c-va-tuan29tn-tu-20-10-den-25-10",
           "title": "Chúa Nhật Thứ 29 Thường Niên - Năm C",
@@ -40301,7 +40911,7 @@
           ]
         },
         {
-          "id": "108.02",
+          "id": "109.02",
           "slug": "cn29-tn-c-va-tuan29tn-tu-20-10-den-25-10--cn29-tn-c-thieunhi",
           "parentSlug": "cn29-tn-c-va-tuan29tn-tu-20-10-den-25-10",
           "title": "CN29 TN C ThieuNhi",
@@ -40356,7 +40966,7 @@
           ]
         },
         {
-          "id": "108.03",
+          "id": "109.03",
           "slug": "cn29-tn-c-va-tuan29tn-tu-20-10-den-25-10--khanhnhattruyengiao",
           "parentSlug": "cn29-tn-c-va-tuan29tn-tu-20-10-den-25-10",
           "title": "KhanhNhatTruyenGiao",
@@ -40528,7 +41138,7 @@
           ]
         },
         {
-          "id": "108.04",
+          "id": "109.04",
           "slug": "cn29-tn-c-va-tuan29tn-tu-20-10-den-25-10--khanhnhattruyengiao-thieunhi",
           "parentSlug": "cn29-tn-c-va-tuan29tn-tu-20-10-den-25-10",
           "title": "KhanhNhatTruyenGiao ThieuNhi",
@@ -40570,7 +41180,7 @@
           ]
         },
         {
-          "id": "108.05",
+          "id": "109.05",
           "slug": "cn29-tn-c-va-tuan29tn-tu-20-10-den-25-10--tuan29tn-tu-20-10-den-25-10",
           "parentSlug": "cn29-tn-c-va-tuan29tn-tu-20-10-den-25-10",
           "title": "Tuan29TN tu 20 10 den 25 10",
@@ -40822,7 +41432,7 @@
       ]
     },
     {
-      "id": "109",
+      "id": "110",
       "slug": "cn30-tn-a-va-tuan30tn-tu-25-10-den-31-10",
       "title": "CN30 TN A va Tuan30TN tu 25 10 den 31 10",
       "subtitle": "Thiết kế phụng vụ",
@@ -40836,7 +41446,7 @@
       "photos": [],
       "children": [
         {
-          "id": "109.01",
+          "id": "110.01",
           "slug": "cn30-tn-a-va-tuan30tn-tu-25-10-den-31-10--cn30-tn-a",
           "parentSlug": "cn30-tn-a-va-tuan30tn-tu-25-10-den-31-10",
           "title": "Chúa Nhật Thứ 30 Thường Niên - Năm A",
@@ -41021,7 +41631,7 @@
           ]
         },
         {
-          "id": "109.02",
+          "id": "110.02",
           "slug": "cn30-tn-a-va-tuan30tn-tu-25-10-den-31-10--tuan30tn-tu-25-10-den-31-10",
           "parentSlug": "cn30-tn-a-va-tuan30tn-tu-25-10-den-31-10",
           "title": "Tuan30TN tu 25 10 den 31 10",
@@ -41273,7 +41883,7 @@
       ]
     },
     {
-      "id": "110",
+      "id": "111",
       "slug": "cn30-tn-b-cn",
       "title": "CN30 TN B CN",
       "subtitle": "Thiết kế phụng vụ",
@@ -41366,7 +41976,7 @@
       ]
     },
     {
-      "id": "111",
+      "id": "112",
       "slug": "cn30-tn-c-va-tuan30tn-tu-27-10-den-01-11",
       "title": "CN30 TN C va Tuan30TN tu 27 10 den 01 11",
       "subtitle": "Thiết kế phụng vụ",
@@ -41380,7 +41990,7 @@
       "photos": [],
       "children": [
         {
-          "id": "111.01",
+          "id": "112.01",
           "slug": "cn30-tn-c-va-tuan30tn-tu-27-10-den-01-11--cn30-tn-c",
           "parentSlug": "cn30-tn-c-va-tuan30tn-tu-27-10-den-01-11",
           "title": "Chúa Nhật Thứ 30 Thường Niên - Năm C",
@@ -41552,7 +42162,7 @@
           ]
         },
         {
-          "id": "111.02",
+          "id": "112.02",
           "slug": "cn30-tn-c-va-tuan30tn-tu-27-10-den-01-11--cn30-tn-c-thieunhi",
           "parentSlug": "cn30-tn-c-va-tuan30tn-tu-27-10-den-01-11",
           "title": "CN30 TN C ThieuNhi",
@@ -41607,7 +42217,7 @@
           ]
         },
         {
-          "id": "111.03",
+          "id": "112.03",
           "slug": "cn30-tn-c-va-tuan30tn-tu-27-10-den-01-11--tuan30tn-tu-27-10-den-01-11",
           "parentSlug": "cn30-tn-c-va-tuan30tn-tu-27-10-den-01-11",
           "title": "Tuan30TN tu 27 10 den 01 11",
@@ -41846,7 +42456,7 @@
       ]
     },
     {
-      "id": "112",
+      "id": "113",
       "slug": "cn31-tn-a-va-tuan31tn-tu-01-11-den-07-11",
       "title": "CN31 TN A va Tuan31TN tu 01 11 den 07 11",
       "subtitle": "Thiết kế phụng vụ",
@@ -41860,7 +42470,7 @@
       "photos": [],
       "children": [
         {
-          "id": "112.01",
+          "id": "113.01",
           "slug": "cn31-tn-a-va-tuan31tn-tu-01-11-den-07-11--le-cac-dang-linh-hon",
           "parentSlug": "cn31-tn-a-va-tuan31tn-tu-01-11-den-07-11",
           "title": "Le Cac Dang Linh Hon",
@@ -42318,7 +42928,7 @@
           ]
         },
         {
-          "id": "112.02",
+          "id": "113.02",
           "slug": "cn31-tn-a-va-tuan31tn-tu-01-11-den-07-11--le-cac-thanh-nam-nu",
           "parentSlug": "cn31-tn-a-va-tuan31tn-tu-01-11-den-07-11",
           "title": "Le Cac Thanh Nam Nu",
@@ -42542,7 +43152,7 @@
           ]
         },
         {
-          "id": "112.03",
+          "id": "113.03",
           "slug": "cn31-tn-a-va-tuan31tn-tu-01-11-den-07-11--tuan-31-tn",
           "parentSlug": "cn31-tn-a-va-tuan31tn-tu-01-11-den-07-11",
           "title": "Tuan 31 TN",
@@ -42768,7 +43378,7 @@
       ]
     },
     {
-      "id": "113",
+      "id": "114",
       "slug": "cn31-tn-b",
       "title": "Chúa Nhật Thứ 31 Thường Niên - Năm B",
       "subtitle": "Mùa Thường Niên / Năm B",
@@ -42822,7 +43432,7 @@
       ]
     },
     {
-      "id": "114",
+      "id": "115",
       "slug": "cn31-tn-c-va-tuan31tn-tu-03-11-den-08-11",
       "title": "CN31 TN C va Tuan31TN tu 03 11 den 08 11",
       "subtitle": "Thiết kế phụng vụ",
@@ -42836,7 +43446,7 @@
       "photos": [],
       "children": [
         {
-          "id": "114.01",
+          "id": "115.01",
           "slug": "cn31-tn-c-va-tuan31tn-tu-03-11-den-08-11--cn31-tn-c",
           "parentSlug": "cn31-tn-c-va-tuan31tn-tu-03-11-den-08-11",
           "title": "Chúa Nhật Thứ 31 Thường Niên - Năm C",
@@ -42891,7 +43501,7 @@
           ]
         },
         {
-          "id": "114.02",
+          "id": "115.02",
           "slug": "cn31-tn-c-va-tuan31tn-tu-03-11-den-08-11--le-cac-dang-linh-hon",
           "parentSlug": "cn31-tn-c-va-tuan31tn-tu-03-11-den-08-11",
           "title": "Le Cac Dang Linh Hon",
@@ -43349,7 +43959,7 @@
           ]
         },
         {
-          "id": "114.03",
+          "id": "115.03",
           "slug": "cn31-tn-c-va-tuan31tn-tu-03-11-den-08-11--tuan31tn-tu-03-11-den-08-11",
           "parentSlug": "cn31-tn-c-va-tuan31tn-tu-03-11-den-08-11",
           "title": "Tuan31TN tu 03 11 den 08 11",
@@ -43575,7 +44185,7 @@
       ]
     },
     {
-      "id": "115",
+      "id": "116",
       "slug": "cn32-tn-a-va-tuan32tn-tu-08-11-den-14-11",
       "title": "CN32 TN A va Tuan32TN tu 08 11 den 14 11",
       "subtitle": "Thiết kế phụng vụ",
@@ -43589,7 +44199,7 @@
       "photos": [],
       "children": [
         {
-          "id": "115.01",
+          "id": "116.01",
           "slug": "cn32-tn-a-va-tuan32tn-tu-08-11-den-14-11--cn32-tn-a",
           "parentSlug": "cn32-tn-a-va-tuan32tn-tu-08-11-den-14-11",
           "title": "Chúa Nhật Thứ 32 Thường Niên - Năm A",
@@ -43852,7 +44462,7 @@
           ]
         },
         {
-          "id": "115.02",
+          "id": "116.02",
           "slug": "cn32-tn-a-va-tuan32tn-tu-08-11-den-14-11--tuan32tn-tu-08-11-den-14-11",
           "parentSlug": "cn32-tn-a-va-tuan32tn-tu-08-11-den-14-11",
           "title": "Tuan32TN tu 08 11 den 14 11",
@@ -44247,7 +44857,7 @@
       ]
     },
     {
-      "id": "116",
+      "id": "117",
       "slug": "cn32-tn-b",
       "title": "Chúa Nhật Thứ 32 Thường Niên - Năm B",
       "subtitle": "Mùa Thường Niên / Năm B",
@@ -44340,7 +44950,7 @@
       ]
     },
     {
-      "id": "117",
+      "id": "118",
       "slug": "cn32-tn-c-va-tuan32tn-tu-10-11-den-15-11",
       "title": "CN32 TN C va Tuan32TN tu 10 11 den 15 11",
       "subtitle": "Thiết kế phụng vụ",
@@ -44354,7 +44964,7 @@
       "photos": [],
       "children": [
         {
-          "id": "117.01",
+          "id": "118.01",
           "slug": "cn32-tn-c-va-tuan32tn-tu-10-11-den-15-11--cn32-tn-c",
           "parentSlug": "cn32-tn-c-va-tuan32tn-tu-10-11-den-15-11",
           "title": "Chúa Nhật Thứ 32 Thường Niên - Năm C",
@@ -44487,7 +45097,7 @@
           ]
         },
         {
-          "id": "117.02",
+          "id": "118.02",
           "slug": "cn32-tn-c-va-tuan32tn-tu-10-11-den-15-11--cn32-tn-c-thieunhi",
           "parentSlug": "cn32-tn-c-va-tuan32tn-tu-10-11-den-15-11",
           "title": "CN32 TN C ThieuNhi",
@@ -44620,7 +45230,7 @@
           ]
         },
         {
-          "id": "117.03",
+          "id": "118.03",
           "slug": "cn32-tn-c-va-tuan32tn-tu-10-11-den-15-11--cung-hien-thanh-duong-laterano",
           "parentSlug": "cn32-tn-c-va-tuan32tn-tu-10-11-den-15-11",
           "title": "Cung Hien Thanh Duong Laterano",
@@ -44792,7 +45402,7 @@
           ]
         },
         {
-          "id": "117.04",
+          "id": "118.04",
           "slug": "cn32-tn-c-va-tuan32tn-tu-10-11-den-15-11--cung-hien-thanh-duong-laterano-thieunhi",
           "parentSlug": "cn32-tn-c-va-tuan32tn-tu-10-11-den-15-11",
           "title": "Cung Hien Thanh Duong Laterano ThieuNhi",
@@ -44925,7 +45535,7 @@
           ]
         },
         {
-          "id": "117.05",
+          "id": "118.05",
           "slug": "cn32-tn-c-va-tuan32tn-tu-10-11-den-15-11--tuan32tn-tu-10-11-den-15-11",
           "parentSlug": "cn32-tn-c-va-tuan32tn-tu-10-11-den-15-11",
           "title": "Tuan32TN tu 10 11 den 15 11",
@@ -45203,7 +45813,7 @@
       ]
     },
     {
-      "id": "118",
+      "id": "119",
       "slug": "cn33-tn-a-va-tuan33tn-tu-15-11-den-21-11",
       "title": "CN33 TN A va Tuan33TN tu 15 11 den 21 11",
       "subtitle": "Thiết kế phụng vụ",
@@ -45217,7 +45827,7 @@
       "photos": [],
       "children": [
         {
-          "id": "118.01",
+          "id": "119.01",
           "slug": "cn33-tn-a-va-tuan33tn-tu-15-11-den-21-11--cn33-tn-a",
           "parentSlug": "cn33-tn-a-va-tuan33tn-tu-15-11-den-21-11",
           "title": "Chúa Nhật Thứ 33 Thường Niên - Năm A",
@@ -45402,7 +46012,7 @@
           ]
         },
         {
-          "id": "118.02",
+          "id": "119.02",
           "slug": "cn33-tn-a-va-tuan33tn-tu-15-11-den-21-11--le-cac-thanh-tu-dao-vn",
           "parentSlug": "cn33-tn-a-va-tuan33tn-tu-15-11-den-21-11",
           "title": "Le Cac Thanh Tu Dao VN",
@@ -45834,7 +46444,7 @@
           ]
         },
         {
-          "id": "118.03",
+          "id": "119.03",
           "slug": "cn33-tn-a-va-tuan33tn-tu-15-11-den-21-11--tuan33tn-tu-15-11-den-21-11",
           "parentSlug": "cn33-tn-a-va-tuan33tn-tu-15-11-den-21-11",
           "title": "Tuan33TN tu 15 11 den 21 11",
@@ -46164,7 +46774,7 @@
       ]
     },
     {
-      "id": "119",
+      "id": "120",
       "slug": "cn33-tn-b-cac-thanh-tu-dao-vn",
       "title": "CN33 TN B Cac Thanh Tu Dao VN",
       "subtitle": "Thiết kế phụng vụ",
@@ -46374,7 +46984,7 @@
       ]
     },
     {
-      "id": "120",
+      "id": "121",
       "slug": "cn33-tn-c-va-tuan33tn-tu-17-11-den-22-11",
       "title": "CN33 TN C va Tuan33TN tu 17 11 den 22 11",
       "subtitle": "Thiết kế phụng vụ",
@@ -46388,7 +46998,7 @@
       "photos": [],
       "children": [
         {
-          "id": "120.01",
+          "id": "121.01",
           "slug": "cn33-tn-c-va-tuan33tn-tu-17-11-den-22-11--cac-thanh-tu-dao-vn",
           "parentSlug": "cn33-tn-c-va-tuan33tn-tu-17-11-den-22-11",
           "title": "Cac Thanh Tu Dao VN",
@@ -46742,7 +47352,7 @@
           ]
         },
         {
-          "id": "120.02",
+          "id": "121.02",
           "slug": "cn33-tn-c-va-tuan33tn-tu-17-11-den-22-11--cn33-tn-c",
           "parentSlug": "cn33-tn-c-va-tuan33tn-tu-17-11-den-22-11",
           "title": "Chúa Nhật Thứ 33 Thường Niên - Năm C",
@@ -46862,7 +47472,7 @@
           ]
         },
         {
-          "id": "120.03",
+          "id": "121.03",
           "slug": "cn33-tn-c-va-tuan33tn-tu-17-11-den-22-11--tuan33tn-tu-17-11-den-22-11",
           "parentSlug": "cn33-tn-c-va-tuan33tn-tu-17-11-den-22-11",
           "title": "Tuan33TN tu 17 11 den 22 11",
@@ -47140,7 +47750,7 @@
       ]
     },
     {
-      "id": "121",
+      "id": "122",
       "slug": "cn34-tn-a-va-tuan34tn-tu-22-11-den-28-11",
       "title": "CN34 TN A va Tuan34TN tu 22 11 den 28 11",
       "subtitle": "Thiết kế phụng vụ",
@@ -47154,7 +47764,7 @@
       "photos": [],
       "children": [
         {
-          "id": "121.01",
+          "id": "122.01",
           "slug": "cn34-tn-a-va-tuan34tn-tu-22-11-den-28-11--cn34-tn-a-chua-kito-vua",
           "parentSlug": "cn34-tn-a-va-tuan34tn-tu-22-11-den-28-11",
           "title": "CN34 TN A Chua Kito Vua",
@@ -47417,7 +48027,7 @@
           ]
         },
         {
-          "id": "121.02",
+          "id": "122.02",
           "slug": "cn34-tn-a-va-tuan34tn-tu-22-11-den-28-11--tuan34tn-tu-22-11-den-28-11",
           "parentSlug": "cn34-tn-a-va-tuan34tn-tu-22-11-den-28-11",
           "title": "Tuan34TN tu 22 11 den 28 11",
@@ -47825,7 +48435,7 @@
       ]
     },
     {
-      "id": "122",
+      "id": "123",
       "slug": "cn34-tn-b-chua-kito-vua",
       "title": "CN34 TN B Chua Kito Vua",
       "subtitle": "Thiết kế phụng vụ",
@@ -47918,7 +48528,7 @@
       ]
     },
     {
-      "id": "123",
+      "id": "124",
       "slug": "cn34-tn-c-va-tuan34tn-tu-24-11-den-29-11",
       "title": "CN34 TN C va Tuan34TN tu 24 11 den 29 11",
       "subtitle": "Thiết kế phụng vụ",
@@ -47932,7 +48542,7 @@
       "photos": [],
       "children": [
         {
-          "id": "123.01",
+          "id": "124.01",
           "slug": "cn34-tn-c-va-tuan34tn-tu-24-11-den-29-11--cn34-tn-c-chua-kito-vua",
           "parentSlug": "cn34-tn-c-va-tuan34tn-tu-24-11-den-29-11",
           "title": "CN34 TN C Chua Kito Vua",
@@ -48182,7 +48792,7 @@
           ]
         },
         {
-          "id": "123.02",
+          "id": "124.02",
           "slug": "cn34-tn-c-va-tuan34tn-tu-24-11-den-29-11--cn34-tn-c-chua-kito-vua-thieunhi",
           "parentSlug": "cn34-tn-c-va-tuan34tn-tu-24-11-den-29-11",
           "title": "CN34 TN C Chua Kito Vua ThieuNhi",
@@ -48237,7 +48847,7 @@
           ]
         },
         {
-          "id": "123.03",
+          "id": "124.03",
           "slug": "cn34-tn-c-va-tuan34tn-tu-24-11-den-29-11--tuan34tn-tu-24-11-den-29-11",
           "parentSlug": "cn34-tn-c-va-tuan34tn-tu-24-11-den-29-11",
           "title": "Tuan34TN tu 24 11 den 29 11",
@@ -48515,7 +49125,7 @@
       ]
     },
     {
-      "id": "124",
+      "id": "125",
       "slug": "dangchuatrongdenthanh",
       "title": "DangChuaTrongDenThanh",
       "subtitle": "Thiết kế phụng vụ",
@@ -48569,7 +49179,7 @@
       ]
     },
     {
-      "id": "125",
+      "id": "126",
       "slug": "duc-me-len-troi",
       "title": "Duc Me Len Troi",
       "subtitle": "Thiết kế phụng vụ",
@@ -48935,7 +49545,7 @@
       ]
     },
     {
-      "id": "126",
+      "id": "127",
       "slug": "duc-me-man-coi",
       "title": "Duc Me Man Coi",
       "subtitle": "Thiết kế phụng vụ",
@@ -49340,7 +49950,7 @@
       ]
     },
     {
-      "id": "127",
+      "id": "128",
       "slug": "ducmaria-methienchua",
       "title": "DucMaria MeThienChua",
       "subtitle": "Thiết kế phụng vụ",
@@ -49602,7 +50212,7 @@
       ]
     },
     {
-      "id": "128",
+      "id": "129",
       "slug": "giang-sinh",
       "title": "Giang Sinh",
       "subtitle": "Thiết kế phụng vụ",
@@ -49616,7 +50226,7 @@
       "photos": [],
       "children": [
         {
-          "id": "128.01",
+          "id": "129.01",
           "slug": "giang-sinh--2021",
           "parentSlug": "giang-sinh",
           "title": "2021",
@@ -49749,7 +50359,7 @@
           ]
         },
         {
-          "id": "128.02",
+          "id": "129.02",
           "slug": "giang-sinh--2022",
           "parentSlug": "giang-sinh",
           "title": "2022",
@@ -49843,7 +50453,7 @@
           ]
         },
         {
-          "id": "128.03",
+          "id": "129.03",
           "slug": "giang-sinh--2023",
           "parentSlug": "giang-sinh",
           "title": "2023",
@@ -49898,7 +50508,7 @@
           ]
         },
         {
-          "id": "128.04",
+          "id": "129.04",
           "slug": "giang-sinh--avatar-fb-cover",
           "parentSlug": "giang-sinh",
           "title": "Avatar FB Cover",
@@ -49940,7 +50550,7 @@
           ]
         },
         {
-          "id": "128.05",
+          "id": "129.05",
           "slug": "giang-sinh--bai-doc-giang-sinh",
           "parentSlug": "giang-sinh",
           "title": "Bai Doc Giang Sinh",
@@ -50242,7 +50852,7 @@
           ]
         },
         {
-          "id": "128.06",
+          "id": "129.06",
           "slug": "giang-sinh--giang-sinh-2024",
           "parentSlug": "giang-sinh",
           "title": "Giang Sinh 2024",
@@ -50297,7 +50907,7 @@
           ]
         },
         {
-          "id": "128.07",
+          "id": "129.07",
           "slug": "giang-sinh--giang-sinh-2025",
           "parentSlug": "giang-sinh",
           "title": "Giang Sinh 2025",
@@ -50352,7 +50962,7 @@
           ]
         },
         {
-          "id": "128.08",
+          "id": "129.08",
           "slug": "giang-sinh--thiep",
           "parentSlug": "giang-sinh",
           "title": "Thiệp",
@@ -50407,7 +51017,7 @@
           ]
         },
         {
-          "id": "128.09",
+          "id": "129.09",
           "slug": "giang-sinh--tuan-bat-nhat-giang-sinh-2025",
           "parentSlug": "giang-sinh",
           "title": "Tuan Bat Nhat Giang Sinh 2025",
@@ -50659,7 +51269,7 @@
       ]
     },
     {
-      "id": "129",
+      "id": "130",
       "slug": "le-cac-thanh-nam-nu",
       "title": "Le Cac Thanh Nam Nu",
       "subtitle": "Thiết kế phụng vụ",
@@ -50804,7 +51414,7 @@
       ]
     },
     {
-      "id": "130",
+      "id": "131",
       "slug": "le-chua-chiu-phep-rua-c",
       "title": "Le Chua Chiu Phep Rua C",
       "subtitle": "Thiết kế phụng vụ",
@@ -50975,7 +51585,7 @@
       ]
     },
     {
-      "id": "131",
+      "id": "132",
       "slug": "le-duc-me-len-troi-15-8",
       "title": "Le Duc Me Len Troi 15 8",
       "subtitle": "Thiết kế phụng vụ",
@@ -51224,7 +51834,7 @@
       ]
     },
     {
-      "id": "132",
+      "id": "133",
       "slug": "le-hien-linh",
       "title": "Le Hien Linh",
       "subtitle": "Thiết kế phụng vụ",
@@ -51238,7 +51848,7 @@
       "photos": [],
       "children": [
         {
-          "id": "132.01",
+          "id": "133.01",
           "slug": "le-hien-linh--cn-le-hien-linh",
           "parentSlug": "le-hien-linh",
           "title": "CN Le Hien Linh",
@@ -51462,7 +52072,7 @@
           ]
         },
         {
-          "id": "132.02",
+          "id": "133.02",
           "slug": "le-hien-linh--cn-le-hien-linh-tn",
           "parentSlug": "le-hien-linh",
           "title": "CN Le Hien Linh TN",
@@ -51517,7 +52127,7 @@
           ]
         },
         {
-          "id": "132.03",
+          "id": "133.03",
           "slug": "le-hien-linh--tuan-sau-le-hien-linh",
           "parentSlug": "le-hien-linh",
           "title": "Tuan sau Le Hien Linh",
@@ -51717,7 +52327,7 @@
       ]
     },
     {
-      "id": "133",
+      "id": "134",
       "slug": "le-phong-thanh-elena-guerra",
       "title": "Le Phong Thanh Elena Guerra",
       "subtitle": "Thiết kế phụng vụ",
@@ -51771,7 +52381,7 @@
       ],
       "children": [
         {
-          "id": "133.01",
+          "id": "134.01",
           "slug": "le-phong-thanh-elena-guerra--hinh-50x70cm",
           "parentSlug": "le-phong-thanh-elena-guerra",
           "title": "Hinh 50x70cm",
@@ -51800,7 +52410,7 @@
           ]
         },
         {
-          "id": "133.02",
+          "id": "134.02",
           "slug": "le-phong-thanh-elena-guerra--logo",
           "parentSlug": "le-phong-thanh-elena-guerra",
           "title": "logo",
@@ -51844,7 +52454,7 @@
       ]
     },
     {
-      "id": "134",
+      "id": "135",
       "slug": "le-thanh-gia-c-2024",
       "title": "Le Thanh Gia C 2024",
       "subtitle": "Thiết kế phụng vụ",
@@ -51898,7 +52508,7 @@
       ]
     },
     {
-      "id": "135",
+      "id": "136",
       "slug": "le-thanh-gia-nam-a-va-le-tu-28-12-den-03-01",
       "title": "Le Thanh Gia Nam A va Le tu 28 12 den 03 01",
       "subtitle": "Thiết kế phụng vụ",
@@ -51912,7 +52522,7 @@
       "photos": [],
       "children": [
         {
-          "id": "135.01",
+          "id": "136.01",
           "slug": "le-thanh-gia-nam-a-va-le-tu-28-12-den-03-01--le-thanh-gia-nam-a",
           "parentSlug": "le-thanh-gia-nam-a-va-le-tu-28-12-den-03-01",
           "title": "Le Thanh Gia Nam A",
@@ -52071,7 +52681,7 @@
           ]
         },
         {
-          "id": "135.02",
+          "id": "136.02",
           "slug": "le-thanh-gia-nam-a-va-le-tu-28-12-den-03-01--le-thanh-gia-nam-a-tn",
           "parentSlug": "le-thanh-gia-nam-a-va-le-tu-28-12-den-03-01",
           "title": "Le Thanh Gia Nam A TN",
@@ -52152,7 +52762,7 @@
           ]
         },
         {
-          "id": "135.03",
+          "id": "136.03",
           "slug": "le-thanh-gia-nam-a-va-le-tu-28-12-den-03-01--le-tu-28-12-den-03-01",
           "parentSlug": "le-thanh-gia-nam-a-va-le-tu-28-12-den-03-01",
           "title": "Le tu 28 12 den 03 01",
@@ -52456,7 +53066,7 @@
       ]
     },
     {
-      "id": "136",
+      "id": "137",
       "slug": "le-tong-lanh-thien-than",
       "title": "Le Tong Lanh Thien Than",
       "subtitle": "Thiết kế phụng vụ",
@@ -52523,7 +53133,7 @@
       ]
     },
     {
-      "id": "137",
+      "id": "138",
       "slug": "le-truyen-tin",
       "title": "Le Truyen Tin",
       "subtitle": "Thiết kế phụng vụ",
@@ -52616,7 +53226,7 @@
       ]
     },
     {
-      "id": "138",
+      "id": "139",
       "slug": "lela-tuanthanh-cnps-2025",
       "title": "LeLa TuanThanh CNPS 2025",
       "subtitle": "Thiết kế phụng vụ",
@@ -52630,7 +53240,7 @@
       "photos": [],
       "children": [
         {
-          "id": "138.01",
+          "id": "139.01",
           "slug": "lela-tuanthanh-cnps-2025--baidoc-vongps",
           "parentSlug": "lela-tuanthanh-cnps-2025",
           "title": "BaiDoc VongPS",
@@ -53036,7 +53646,7 @@
           ]
         },
         {
-          "id": "138.02",
+          "id": "139.02",
           "slug": "lela-tuanthanh-cnps-2025--cn-phucsinh",
           "parentSlug": "lela-tuanthanh-cnps-2025",
           "title": "CN PhucSinh",
@@ -53169,7 +53779,7 @@
           ]
         },
         {
-          "id": "138.03",
+          "id": "139.03",
           "slug": "lela-tuanthanh-cnps-2025--le-la",
           "parentSlug": "lela-tuanthanh-cnps-2025",
           "title": "Le La",
@@ -53263,7 +53873,7 @@
           ]
         },
         {
-          "id": "138.04",
+          "id": "139.04",
           "slug": "lela-tuanthanh-cnps-2025--tuan-thanh",
           "parentSlug": "lela-tuanthanh-cnps-2025",
           "title": "Tuan Thanh",
@@ -53398,7 +54008,7 @@
       ]
     },
     {
-      "id": "139",
+      "id": "140",
       "slug": "lela-tuanthanh-ps-2026",
       "title": "LeLa TuanThanh PS 2026",
       "subtitle": "Thiết kế phụng vụ",
@@ -53412,7 +54022,7 @@
       "photos": [],
       "children": [
         {
-          "id": "139.01",
+          "id": "140.01",
           "slug": "lela-tuanthanh-ps-2026--cn-phucsinh",
           "parentSlug": "lela-tuanthanh-ps-2026",
           "title": "CN PhucSinh",
@@ -53753,7 +54363,7 @@
           ]
         },
         {
-          "id": "139.02",
+          "id": "140.02",
           "slug": "lela-tuanthanh-ps-2026--le-la-nam-a",
           "parentSlug": "lela-tuanthanh-ps-2026",
           "title": "Le La Nam A",
@@ -53990,7 +54600,7 @@
           ]
         },
         {
-          "id": "139.03",
+          "id": "140.03",
           "slug": "lela-tuanthanh-ps-2026--tuan-bat-nhat-ps",
           "parentSlug": "lela-tuanthanh-ps-2026",
           "title": "Tuan Bat Nhat PS",
@@ -54227,7 +54837,7 @@
           ]
         },
         {
-          "id": "139.04",
+          "id": "140.04",
           "slug": "lela-tuanthanh-ps-2026--tuan-thanh",
           "parentSlug": "lela-tuanthanh-ps-2026",
           "title": "Tuan Thanh",
@@ -54242,7 +54852,7 @@
           "photos": [],
           "children": [
             {
-              "id": "139.04.01",
+              "id": "140.04.01",
               "slug": "lela-tuanthanh-ps-2026--tuan-thanh--t5-tuanthanh",
               "parentSlug": "lela-tuanthanh-ps-2026--tuan-thanh",
               "title": "T5 TuanThanh",
@@ -54453,7 +55063,7 @@
               ]
             },
             {
-              "id": "139.04.02",
+              "id": "140.04.02",
               "slug": "lela-tuanthanh-ps-2026--tuan-thanh--t6-tuanthanh",
               "parentSlug": "lela-tuanthanh-ps-2026--tuan-thanh",
               "title": "T6 TuanThanh",
@@ -54638,7 +55248,7 @@
               ]
             },
             {
-              "id": "139.04.03",
+              "id": "140.04.03",
               "slug": "lela-tuanthanh-ps-2026--tuan-thanh--t7-tuanthanh-nam-a",
               "parentSlug": "lela-tuanthanh-ps-2026--tuan-thanh",
               "title": "T7 TuanThanh Nam A",
@@ -54810,7 +55420,7 @@
               ],
               "children": [
                 {
-                  "id": "139.04.03.01",
+                  "id": "140.04.03.01",
                   "slug": "lela-tuanthanh-ps-2026--tuan-thanh--t7-tuanthanh-nam-a--baidoc-vongps",
                   "parentSlug": "lela-tuanthanh-ps-2026--tuan-thanh--t7-tuanthanh-nam-a",
                   "title": "BaiDoc VongPS",
@@ -55231,7 +55841,7 @@
               ]
             },
             {
-              "id": "139.04.04",
+              "id": "140.04.04",
               "slug": "lela-tuanthanh-ps-2026--tuan-thanh--t234-tuanthanh",
               "parentSlug": "lela-tuanthanh-ps-2026--tuan-thanh",
               "title": "T234 TuanThanh",
@@ -55329,7 +55939,7 @@
       ]
     },
     {
-      "id": "140",
+      "id": "141",
       "slug": "letro-muachay",
       "title": "LeTro MuaChay",
       "subtitle": "Thiết kế phụng vụ",
@@ -55500,7 +56110,7 @@
       ]
     },
     {
-      "id": "141",
+      "id": "142",
       "slug": "ngam-15-su-thuong-kho",
       "title": "Ngam 15 Su Thuong Kho",
       "subtitle": "Thiết kế phụng vụ",
@@ -55514,7 +56124,7 @@
       "photos": [],
       "children": [
         {
-          "id": "141.01",
+          "id": "142.01",
           "slug": "ngam-15-su-thuong-kho--hinh-hq",
           "parentSlug": "ngam-15-su-thuong-kho",
           "title": "Hinh HQ",
@@ -55740,7 +56350,7 @@
       ]
     },
     {
-      "id": "142",
+      "id": "143",
       "slug": "ngam-dau-danh-va-ngam-rang",
       "title": "Ngam Dau Danh va Ngam Rang",
       "subtitle": "Thiết kế phụng vụ",
@@ -55754,7 +56364,7 @@
       "photos": [],
       "children": [
         {
-          "id": "142.01",
+          "id": "143.01",
           "slug": "ngam-dau-danh-va-ngam-rang--ngam-dau-danh",
           "parentSlug": "ngam-dau-danh-va-ngam-rang",
           "title": "NGẮM DẤU ĐANH",
@@ -55861,7 +56471,7 @@
           ]
         },
         {
-          "id": "142.02",
+          "id": "143.02",
           "slug": "ngam-dau-danh-va-ngam-rang--ngam-rang",
           "parentSlug": "ngam-dau-danh-va-ngam-rang",
           "title": "NGẮM RẰNG",
@@ -55983,7 +56593,7 @@
       ]
     },
     {
-      "id": "143",
+      "id": "144",
       "slug": "ruoclelandau-ln-2025",
       "title": "RuocLeLanDau LN 2025",
       "subtitle": "Thiết kế phụng vụ",
@@ -55997,7 +56607,7 @@
       "photos": [],
       "children": [
         {
-          "id": "143.01",
+          "id": "144.01",
           "slug": "ruoclelandau-ln-2025--backdrop-400x250cm",
           "parentSlug": "ruoclelandau-ln-2025",
           "title": "Backdrop 400x250cm",
@@ -56026,7 +56636,7 @@
           ]
         },
         {
-          "id": "143.02",
+          "id": "144.02",
           "slug": "ruoclelandau-ln-2025--backdrop-chuphinh-140x200cm",
           "parentSlug": "ruoclelandau-ln-2025",
           "title": "Backdrop ChupHinh 140x200cm",
@@ -56055,7 +56665,7 @@
           ]
         },
         {
-          "id": "143.03",
+          "id": "144.03",
           "slug": "ruoclelandau-ln-2025--file-16x9",
           "parentSlug": "ruoclelandau-ln-2025",
           "title": "File 16x9",
@@ -56125,7 +56735,7 @@
       ]
     },
     {
-      "id": "144",
+      "id": "145",
       "slug": "sn-thanh-gioan-tay-gia",
       "title": "SN Thanh Gioan Tay Gia",
       "subtitle": "Thiết kế phụng vụ",
@@ -56192,7 +56802,7 @@
       ]
     },
     {
-      "id": "145",
+      "id": "146",
       "slug": "tet",
       "title": "TET",
       "subtitle": "Thiết kế phụng vụ",
@@ -56206,7 +56816,7 @@
       "photos": [],
       "children": [
         {
-          "id": "145.01",
+          "id": "146.01",
           "slug": "tet--avatar-2025",
           "parentSlug": "tet",
           "title": "Avatar 2025",
@@ -56235,7 +56845,7 @@
           ]
         },
         {
-          "id": "145.02",
+          "id": "146.02",
           "slug": "tet--cover-fb-2025",
           "parentSlug": "tet",
           "title": "Cover FB 2025",
@@ -56264,7 +56874,7 @@
           ]
         },
         {
-          "id": "145.03",
+          "id": "146.03",
           "slug": "tet--tatnien-giaothua-mung1234tet",
           "parentSlug": "tet",
           "title": "TatNien GiaoThua Mung1234Tet",
@@ -56464,7 +57074,7 @@
       ]
     },
     {
-      "id": "146",
+      "id": "147",
       "slug": "thanh-le-cau-cho-viec-bao-ve-cong-trinh-tao-dung",
       "title": "THÁNH LỄ CẦU CHO VIỆC BẢO VỆ CÔNG TRÌNH TẠO DỰNG",
       "subtitle": "Thiết kế phụng vụ",
@@ -56609,7 +57219,7 @@
       ]
     },
     {
-      "id": "147",
+      "id": "148",
       "slug": "thanh-cecilia",
       "title": "Thanh Cecilia",
       "subtitle": "Thiết kế phụng vụ",
@@ -56650,7 +57260,7 @@
       ]
     },
     {
-      "id": "148",
+      "id": "149",
       "slug": "thanh-clementedcct-15-03",
       "title": "Thanh ClementeDCCT 15 03",
       "subtitle": "Thiết kế phụng vụ",
@@ -56691,7 +57301,7 @@
       ]
     },
     {
-      "id": "149",
+      "id": "150",
       "slug": "thanh-giuse",
       "title": "Thanh Giuse",
       "subtitle": "Thiết kế phụng vụ",
@@ -56705,7 +57315,7 @@
       "photos": [],
       "children": [
         {
-          "id": "149.01",
+          "id": "150.01",
           "slug": "thanh-giuse--2025",
           "parentSlug": "thanh-giuse",
           "title": "2025",
@@ -56775,7 +57385,7 @@
       ]
     },
     {
-      "id": "150",
+      "id": "151",
       "slug": "thanh-maria-goretti",
       "title": "Thanh Maria Goretti",
       "subtitle": "Thiết kế phụng vụ",
@@ -56789,7 +57399,7 @@
       "photos": [],
       "children": [
         {
-          "id": "150.01",
+          "id": "151.01",
           "slug": "thanh-maria-goretti--backdrop-400x225cm",
           "parentSlug": "thanh-maria-goretti",
           "title": "Backdrop 400x225cm",
@@ -56831,7 +57441,7 @@
           ]
         },
         {
-          "id": "150.02",
+          "id": "151.02",
           "slug": "thanh-maria-goretti--hinh-16x9",
           "parentSlug": "thanh-maria-goretti",
           "title": "Hinh 16x9",
@@ -56873,7 +57483,7 @@
           ]
         },
         {
-          "id": "150.03",
+          "id": "151.03",
           "slug": "thanh-maria-goretti--hinh-60x90cm",
           "parentSlug": "thanh-maria-goretti",
           "title": "Hinh 60x90cm",
@@ -56904,7 +57514,7 @@
       ]
     },
     {
-      "id": "151",
+      "id": "152",
       "slug": "thanh-teresa",
       "title": "Thanh Teresa",
       "subtitle": "Thiết kế phụng vụ",
@@ -56971,7 +57581,7 @@
       ]
     },
     {
-      "id": "152",
+      "id": "153",
       "slug": "thanh-vinh-son",
       "title": "Thanh Vinh Son",
       "subtitle": "Thiết kế phụng vụ",
@@ -57025,7 +57635,7 @@
       ]
     },
     {
-      "id": "153",
+      "id": "154",
       "slug": "thanhpherophaolo-va-tuan13tn-tu-30-06-den-05-07",
       "title": "ThanhPheroPhaolo va Tuan13TN tu 30 06 den 05 07",
       "subtitle": "Thiết kế phụng vụ",
@@ -57039,7 +57649,7 @@
       "photos": [],
       "children": [
         {
-          "id": "153.01",
+          "id": "154.01",
           "slug": "thanhpherophaolo-va-tuan13tn-tu-30-06-den-05-07--thanh-phero-phaolo",
           "parentSlug": "thanhpherophaolo-va-tuan13tn-tu-30-06-den-05-07",
           "title": "Thanh Phero Phaolo",
@@ -57289,7 +57899,7 @@
           ]
         },
         {
-          "id": "153.02",
+          "id": "154.02",
           "slug": "thanhpherophaolo-va-tuan13tn-tu-30-06-den-05-07--tuan13tn-tu-30-06-den-05-07",
           "parentSlug": "thanhpherophaolo-va-tuan13tn-tu-30-06-den-05-07",
           "title": "Tuan13TN tu 30 06 den 05 07",
@@ -57541,7 +58151,7 @@
       ]
     },
     {
-      "id": "154",
+      "id": "155",
       "slug": "thien-than-ho-thu",
       "title": "Thien than ho thu",
       "subtitle": "Thiết kế phụng vụ",
@@ -57608,7 +58218,7 @@
       ]
     },
     {
-      "id": "155",
+      "id": "156",
       "slug": "tuan-02-ps-va-le-tu-28-04-den-03-05",
       "title": "Tuan 02 PS va Le tu 28 04 den 03 05",
       "subtitle": "Thiết kế phụng vụ",
@@ -57987,7 +58597,7 @@
       ]
     },
     {
-      "id": "156",
+      "id": "157",
       "slug": "tuan-bat-nhat-ps-2025",
       "title": "Tuan Bat Nhat PS 2025",
       "subtitle": "Thiết kế phụng vụ",
